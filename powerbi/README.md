@@ -1,27 +1,33 @@
-# Power BI model
+# Power BI project
 
-Run `gcfeval run`, then in Power BI Desktop use **Get data > Text/CSV** (encoding UTF-8)
-for each file in `data/processed/powerbi/`.
+[GCFPortfolio.pbip](GCFPortfolio.pbip) contains the data model, relationships, DAX measures
+and two report pages (portfolio overview and Readiness programme).
 
-## Relationships
+## Open it
 
-| From (many) | To (one) |
-| --- | --- |
-| `project_countries[ref]` | `projects[ref]` |
-| `project_countries[iso3]` | `countries[iso3]` |
-| `project_result_areas[ref]` | `projects[ref]` |
-| `projects[entity]` | `entities[entity]` |
+1. Install [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop)
+   (free, Windows).
+2. Double-click `GCFPortfolio.pbip`. If Power BI asks for it, enable
+   **Power BI Project (.pbip)** and **enhanced report format (PBIR)** under
+   *File > Options > Preview features*, then reopen.
+3. Click **Refresh**. The data is embedded in the project, so there are no paths to set.
 
-`readiness` stands alone: it names countries rather than using ISO3 codes.
+![Layout preview](../docs/images/powerbi_preview.png)
 
-Then add the measures in [measures.dax](measures.dax).
+The image above is a layout preview drawn in Python, not a Power BI screenshot.
 
-## Suggested pages
+## Status
 
-1. **Portfolio overview:** cards for funding, projects and median size; funding by theme;
-   approvals by year.
-2. **Geography:** map of `countries[iso3]` with *Allocated Funding*; slicers for LDC and SIDS.
-3. **Access:** *Direct Access Share* by region and theme; entity table.
-4. **Readiness:** funding and cancellation rate by region and activity.
+The JSON files are validated against Microsoft's published schemas. The project has not yet
+been opened in Power BI Desktop.
 
-To group countries by region in visuals, use `countries[region]`.
+## Regenerate
+
+```bash
+gcfeval powerbi                        # rebuild the project from data/raw
+python docs/make_powerbi_preview.py    # redraw the preview
+```
+
+`gcfeval powerbi` overwrites the model and report definitions, so save manual changes in
+Power BI Desktop under another name first. Measures are defined in
+[measures.dax](measures.dax).

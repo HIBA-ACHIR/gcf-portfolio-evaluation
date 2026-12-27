@@ -1,0 +1,16 @@
+relationship project_countries_projects
+	crossFilteringBehavior: bothDirections
+	fromColumn: project_countries.ref
+	toColumn: projects.ref
+
+relationship project_countries_countries
+	fromColumn: project_countries.iso3
+	toColumn: countries.iso3
+
+relationship project_result_areas_projects
+	fromColumn: project_result_areas.ref
+	toColumn: projects.ref
+
+relationship projects_entities
+	fromColumn: projects.entity
+	toColumn: entities.entity

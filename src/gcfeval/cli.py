@@ -8,7 +8,7 @@ import logging
 import sys
 from pathlib import Path
 
-from gcfeval import clean, dashboard, extract, ingest, ml, report, search, validate
+from gcfeval import clean, dashboard, extract, ingest, ml, powerbi, report, search, validate
 
 RAW = Path("data/raw")
 PROCESSED = Path("data/processed")
@@ -64,6 +64,7 @@ def main(argv: list[str] | None = None) -> int:
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("download", help="refresh data/raw from HDX")
     commands.add_parser("run", help="build tables, checks, figures and the report")
+    commands.add_parser("powerbi", help="regenerate the Power BI project in powerbi/")
     search_parser = commands.add_parser("search", help="search funded activities")
     search_parser.add_argument("query")
     search_parser.add_argument("-k", type=int, default=10)
@@ -77,6 +78,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "download":
         manifest = ingest.download(RAW)
         logging.info("Downloaded %d source files", len(manifest["files"]))
+        return 0
+    if args.command == "powerbi":
+        tables = clean.build_tables(clean.load_raw(RAW))
+        logging.info("Wrote %d files", len(powerbi.write_project(tables, Path("powerbi"))))
         return 0
     if args.command == "search":
         return find(args.query, args.k)

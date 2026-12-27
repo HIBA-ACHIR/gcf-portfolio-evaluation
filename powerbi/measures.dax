@@ -1,0 +1,29 @@
+// Measures for the tables in data/processed/powerbi. Create each with "New measure".
+
+GCF Funding = SUM ( projects[financing_usd] )
+
+Projects = DISTINCTCOUNT ( projects[ref] )
+
+Median Project Size = MEDIAN ( projects[financing_usd] )
+
+Direct Access Share =
+DIVIDE (
+    CALCULATE ( [GCF Funding], projects[direct_access] = TRUE () ),
+    [GCF Funding]
+)
+
+// Splits multi-country projects equally. Use this for country and region visuals,
+// where [GCF Funding] would count a shared project once per country.
+Allocated Funding =
+SUMX (
+    project_countries,
+    DIVIDE ( RELATED ( projects[financing_usd] ), RELATED ( projects[n_countries] ) )
+)
+
+Readiness Funding = SUM ( readiness[financing_usd] )
+
+Readiness Cancellation Rate =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( readiness ), readiness[status] = "Cancelled" ),
+    COUNTROWS ( readiness )
+)

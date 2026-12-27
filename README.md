@@ -7,9 +7,22 @@ retrieval, a findings report and a Power BI model.
 > Independent personal project using public data. It is not affiliated with or endorsed
 > by the Green Climate Fund or its Independent Evaluation Unit.
 
-**Read the results: [reports/findings.md](reports/findings.md)**
+[![CI](https://github.com/HIBA-ACHIR/realbank/actions/workflows/ci.yml/badge.svg)](https://github.com/HIBA-ACHIR/realbank/actions/workflows/ci.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+![Licence: MIT](https://img.shields.io/badge/code-MIT-green)
+![Data: CC BY](https://img.shields.io/badge/data-CC%20BY-lightgrey)
 
-![Funding by region](reports/figures/funding_by_region.png)
+**Read the full results: [reports/findings.md](reports/findings.md)**
+
+```mermaid
+flowchart LR
+    A[HDX: GCF datasets] --> B[Ingest] --> C[Clean] --> D{Quality checks}
+    D --> E[Statistics]
+    D --> F[Text classifier]
+    D --> G[Search and extraction]
+    D --> H[Power BI tables]
+    E & F & G --> I[Findings report]
+```
 
 ## Highlights
 
@@ -23,6 +36,30 @@ Snapshot retrieved on 27 December 2026 (372 funded activities, USD 21.38 billion
 - 325 Readiness grants have no activity label. A TF-IDF classifier reaches 0.80 macro-F1
   in grouped cross-validation (keyword rules: 0.71) and flags uncertain suggestions.
 - Title search reaches a mean precision@10 of 0.85 (random ranking: 0.34).
+
+## Portfolio at a glance
+
+| Funding by region | Funding by theme |
+| --- | --- |
+| ![Funding by region](reports/figures/funding_by_region.png) | ![Funding by theme](reports/figures/funding_by_theme.png) |
+| **Approvals by year** | **Result areas** |
+| ![Projects by approval year](reports/figures/projects_by_year.png) | ![Result areas](reports/figures/result_areas.png) |
+
+## Machine learning
+
+![Classifier comparison](reports/figures/classifier_comparison.png)
+
+## Screenshots
+
+Images of real command output, regenerated with `python docs/make_screenshots.py`.
+
+### Searching funded activities
+
+![Output of gcfeval search](docs/images/search.png)
+
+### Test suite
+
+![Output of pytest](docs/images/tests.png)
 
 ## Quick start
 

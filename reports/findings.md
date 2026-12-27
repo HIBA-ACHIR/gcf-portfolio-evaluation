@@ -113,6 +113,8 @@ Per class, for the logistic regression:
 
 Suggestions were produced for 325 unlabelled grants; 146 fall below 60% confidence and are flagged for human review. The accuracy above was measured on labelled grants; it may be lower on unlabelled ones if they differ systematically.
 
+![Classifier comparison](figures/classifier_comparison.png)
+
 ## Document retrieval
 
 TF-IDF search over project titles only; relevance is GCF's own result-area tag.

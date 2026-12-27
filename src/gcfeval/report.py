@@ -96,6 +96,12 @@ def write_report(
     classifier = ml.evaluate(tables["readiness"])
     suggestions = ml.impute_activities(tables["readiness"])
     retrieval = search.evaluate_retrieval(tables)
+    bar_chart(
+        classifier["scores"].set_index("model")["macro_f1"],
+        "Readiness activity classifier: macro-F1 by model",
+        path.parent / "figures" / "classifier_comparison.png",
+        lambda v: f"{v:.2f}",
+    )
     extraction = extract.evaluate_extraction(tables)
 
     percent = "{:.1%}"
@@ -174,6 +180,7 @@ def write_report(
         f"{int(suggestions['needs_review'].sum())} fall below {ml.REVIEW_THRESHOLD:.0%} "
         "confidence and are flagged for human review. The accuracy above was measured on "
         "labelled grants; it may be lower on unlabelled ones if they differ systematically.",
+        "![Classifier comparison](figures/classifier_comparison.png)",
         "## Document retrieval",
         "TF-IDF search over project titles only; relevance is GCF's own result-area tag.",
         markdown_table(retrieval, {"precision_at_k": "{:.2f}", "random_baseline": "{:.2f}"}),
@@ -184,5 +191,4 @@ def write_report(
         f"{extraction['n_titles']} project titles. {extraction['precision']:.1%} of the "
         "extracted countries appear in that project's country list.",
     ]
-    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n\n".join(sections) + "\n", encoding="utf-8")

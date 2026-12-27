@@ -66,3 +66,37 @@ def test_fetch_retries_transient_errors(monkeypatch):
     monkeypatch.setattr(ingest.time, "sleep", lambda seconds: None)
     assert isinstance(ingest.fetch("https://example.invalid"), Response)
     assert len(calls) == 3
+
+
+def test_access_trend_detects_a_rising_share():
+    projects = pd.DataFrame(
+        {
+            "ref": list("abcdef"),
+            "approval_year": [2016, 2016, 2017, 2017, 2018, 2018],
+            "direct_access": [False, False, False, True, True, True],
+        }
+    )
+    yearly, trend = analysis.access_trend(projects)
+    assert yearly["direct_share"].tolist() == [0.0, 0.5, 1.0]
+    assert trend["tau"] > 0
+
+
+def test_readiness_summary_cancellation_rate():
+    readiness = pd.DataFrame(
+        {
+            "region": ["A", "A"],
+            "status": ["Cancelled", "Completed"],
+            "financing_usd": [1.0, 3.0],
+        }
+    )
+    row = analysis.readiness_summary(readiness, "region").loc["A"]
+    assert row["cancellation_rate"] == 0.5
+    assert row["financing_usd"] == 4.0
+
+
+def test_bootstrap_interval_contains_the_estimate():
+    difference, low, high = analysis.median_difference_ci(
+        pd.Series(range(10, 30)), pd.Series(range(0, 20)), draws=500
+    )
+    assert difference == 10
+    assert low <= difference <= high

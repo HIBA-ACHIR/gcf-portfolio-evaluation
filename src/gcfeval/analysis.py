@@ -6,7 +6,9 @@ import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
 from scipy import stats
+from statsmodels.stats.diagnostic import het_breuschpagan
 from statsmodels.stats.multitest import multipletests
+from statsmodels.stats.outliers_influence import variance_inflation_factor
 
 
 def composition(projects: pd.DataFrame, by: str) -> pd.DataFrame:
@@ -122,3 +124,53 @@ def regression_table(model) -> pd.DataFrame:
     )
     out.loc["Intercept", "percent_change"] = np.nan  # a baseline level, not a change
     return out
+
+
+def access_trend(projects: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """Direct-access share of approvals per year, with a rank test for a time trend."""
+    data = projects.dropna(subset=["direct_access", "approval_year"])
+    data = data.assign(direct=data["direct_access"].astype(bool).astype(int))
+    yearly = data.groupby("approval_year").agg(projects=("ref", "size"), direct=("direct", "sum"))
+    yearly["direct_share"] = yearly["direct"] / yearly["projects"]
+    tau, p_value = stats.kendalltau(data["approval_year"], data["direct"])
+    return yearly, {"tau": float(tau), "p_value": float(p_value)}
+
+
+def readiness_summary(readiness: pd.DataFrame, by: str) -> pd.DataFrame:
+    """Readiness grants, funding and cancellation rate for each value of `by`."""
+    data = readiness.assign(cancelled=readiness["status"] == "Cancelled")
+    out = data.groupby(by).agg(
+        grants=("status", "size"),
+        financing_usd=("financing_usd", "sum"),
+        median_usd=("financing_usd", "median"),
+        cancellation_rate=("cancelled", "mean"),
+    )
+    return out.sort_values("financing_usd", ascending=False)
+
+
+def median_difference_ci(
+    a: pd.Series, b: pd.Series, draws: int = 5000, seed: int = 42
+) -> tuple[float, float, float]:
+    """Median of `a` minus median of `b`, with a 95% percentile bootstrap interval."""
+    rng = np.random.default_rng(seed)
+    first = rng.choice(a.to_numpy(), size=(draws, len(a)))
+    second = rng.choice(b.to_numpy(), size=(draws, len(b)))
+    differences = np.median(first, axis=1) - np.median(second, axis=1)
+    low, high = np.percentile(differences, [2.5, 97.5])
+    return float(a.median() - b.median()), float(low), float(high)
+
+
+def regression_diagnostics(model) -> pd.DataFrame:
+    """Checks on the assumptions behind the size regression."""
+    exog, names = model.model.exog, model.model.exog_names
+    worst_vif = max(
+        variance_inflation_factor(exog, i) for i, name in enumerate(names) if name != "Intercept"
+    )
+    return pd.DataFrame(
+        [
+            ("Breusch-Pagan p-value (constant variance)", het_breuschpagan(model.resid, exog)[1]),
+            ("Jarque-Bera p-value (normal residuals)", stats.jarque_bera(model.resid).pvalue),
+            ("Largest variance inflation factor", worst_vif),
+        ],
+        columns=["diagnostic", "value"],
+    )

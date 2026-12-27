@@ -104,6 +104,19 @@ def write_report(
     )
     extraction = extract.evaluate_extraction(tables)
 
+    yearly, trend = analysis.access_trend(projects)
+    bar_chart(
+        yearly["direct_share"].rename(index=int) * 100,
+        "Direct access share of approvals by year (%)",
+        path.parent / "figures" / "direct_access_trend.png",
+        lambda v: f"{v:.0f}%",
+    )
+    known = projects.dropna(subset=["direct_access"])
+    is_direct = known["direct_access"].astype(bool)
+    difference, low, high = analysis.median_difference_ci(
+        known.loc[is_direct, "financing_usd"], known.loc[~is_direct, "financing_usd"]
+    )
+
     percent = "{:.1%}"
     money = "{:,.0f}"
 
@@ -154,6 +167,22 @@ def write_report(
         "group named is larger) or Cramér's V (chi-square). `p_holm` corrects for the "
         "four tests.",
         markdown_table(tests, {"effect": "{:.3f}", "p_value": "{:.2g}", "p_holm": "{:.2g}"}),
+        f"Median size, direct access minus international: USD {difference / 1e6:.1f}m "
+        f"(95% bootstrap interval {low / 1e6:.1f}m to {high / 1e6:.1f}m).",
+        "## Is direct access growing?",
+        markdown_table(
+            yearly.reset_index().astype({"approval_year": int}),
+            {"direct_share": percent},
+        ),
+        f"Kendall's tau between approval year and direct access: {trend['tau']:.3f} "
+        f"(p = {trend['p_value']:.2g}).",
+        "![Direct access trend](figures/direct_access_trend.png)",
+        "## Readiness programme",
+        "### By region",
+        markdown_table(
+            analysis.readiness_summary(tables["readiness"], "region").reset_index(),
+            {"financing_usd": money, "median_usd": money, "cancellation_rate": percent},
+        ),
         "## What is associated with project size",
         f"OLS on log GCF funding, HC3 standard errors, n = {int(model.nobs)}, "
         f"R² = {model.rsquared:.3f}. These are associations, not causal effects.",
@@ -167,6 +196,10 @@ def write_report(
                 "percent_change": "{:+.1f}%",
             },
         ),
+        "### Diagnostics",
+        markdown_table(analysis.regression_diagnostics(model), {"value": "{:.3g}"}),
+        "Small p-values indicate a violated assumption. HC3 errors allow for non-constant "
+        "variance.",
         "## Classifying Readiness grants",
         f"{classifier['n_labelled']} labelled grants ({classifier['n_unique_titles']} distinct "
         "titles), 5-fold cross-validation grouped by title.",
@@ -181,6 +214,14 @@ def write_report(
         "confidence and are flagged for human review. The accuracy above was measured on "
         "labelled grants; it may be lower on unlabelled ones if they differ systematically.",
         "![Classifier comparison](figures/classifier_comparison.png)",
+        "### How far can suggestions be trusted?",
+        "Cross-validated accuracy when only suggestions above a confidence level are accepted.",
+        markdown_table(
+            ml.threshold_table(tables["readiness"]),
+            {"min_confidence": "{:.0%}", "coverage": percent, "accuracy": percent},
+        ),
+        "### What the model relies on",
+        markdown_table(ml.top_terms(tables["readiness"])),
         "## Document retrieval",
         "TF-IDF search over project titles only; relevance is GCF's own result-area tag.",
         markdown_table(retrieval, {"precision_at_k": "{:.2f}", "random_baseline": "{:.2f}"}),

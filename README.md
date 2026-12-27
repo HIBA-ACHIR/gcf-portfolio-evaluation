@@ -48,6 +48,15 @@ access modality. Download it and open it in a browser; it needs no server.
 
 ![Dashboard](docs/images/dashboard.png)
 
+## Power BI
+
+A ready-made [Power BI project](powerbi/README.md) with the data model, measures and two
+report pages.
+
+![Power BI layout preview](docs/images/powerbi_preview.png)
+
+_Layout preview drawn in Python from the project data, not a Power BI screenshot._
+
 ## Portfolio at a glance
 
 | Funding by region | Funding by theme |
@@ -104,7 +113,7 @@ ruff check .
 | `src/gcfeval/search.py` | Retrieval and its evaluation |
 | `src/gcfeval/extract.py` | Country extraction from titles and its evaluation |
 | `src/gcfeval/dashboard.py` | Self-contained interactive dashboard |
-| `powerbi/` | Model relationships and DAX measures |
+| `powerbi/` | Power BI project (.pbip) and DAX measures |
 | `docs/` | [Data dictionary](docs/data_dictionary.md), [methodology and limitations](docs/methodology.md) |
 | `data/raw/` | Committed data snapshot and manifest |
 | `data/processed/` | Generated, not committed |

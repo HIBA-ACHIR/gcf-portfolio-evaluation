@@ -1,0 +1,853 @@
+{
+  "retrieved_at": "2026-12-27T01:06:55+00:00",
+  "source": "https://data.humdata.org/organization/gcf",
+  "licence": "Creative Commons Attribution International (CC BY)",
+  "files": [
+    {
+      "dataset": "afghanistan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/2db21c84-b80e-4a07-bd9d-1e08104336e4/resource/50ccaa60-2d29-4178-98d3-f40f92857280/download/afghanistan-gcf-funded-activities.csv",
+      "sha256": "2ea38a94462bb1d6b4cfcb9e6397915a8b28afe241961aaa1b4ba84733d3d14b",
+      "rows": 1
+    },
+    {
+      "dataset": "albania-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/2ffaa4f0-4f64-494f-a190-4c28d8eeec5e/resource/4fa3a222-8818-486a-8dc5-c7b47e37ca71/download/albania-gcf-funded-activities.csv",
+      "sha256": "3926bd808e02cd346584ebfa7860af1a99e4d60450fadc8a2582d6c0c51fe4d5",
+      "rows": 5
+    },
+    {
+      "dataset": "angola-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/7d6681c3-618d-42b8-8b42-8b6cf7db3adf/resource/5302ff87-a637-434f-a5e2-ee3775cc6ff4/download/angola-gcf-funded-activities.csv",
+      "sha256": "4d89a00a00ea2733bcb086016c532414a588803f2338a8e0baef20bac872d3b2",
+      "rows": 3
+    },
+    {
+      "dataset": "antigua-and-barbuda-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/90a0df70-3767-45d9-af81-bb2adbe4f146/resource/68b61f64-6b70-42b7-bb99-bcc765ad0902/download/antigua-and-barbuda-gcf-funded-activities.csv",
+      "sha256": "43eccd3319e3a22909424a8dfba97df1afdc4632e4dc7aa264d2803542ba515a",
+      "rows": 3
+    },
+    {
+      "dataset": "argentina-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/ea2e2e48-caac-4bc8-b657-49bdeca47eed/resource/6d7c3547-a1e4-4f8e-9db4-87c1501e1aea/download/argentina-gcf-funded-activities.csv",
+      "sha256": "6747b05f05a090e7f63b4cb4085552e76fc453c89f8a2a5b44d22b733247ca23",
+      "rows": 7
+    },
+    {
+      "dataset": "armenia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/07aec7f1-2f10-41a4-92ea-fc8f8f181c5f/resource/e631e943-d4ca-43d4-a3c3-1dc5f99adbc2/download/armenia-gcf-funded-activities.csv",
+      "sha256": "c392388b992b66c51a81f0a89bcdcc6961679a1e4b2cd1629c91764401b5aa6b",
+      "rows": 10
+    },
+    {
+      "dataset": "azerbaijan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/f14b4954-2160-4995-8083-d150871ef855/resource/0ce25479-2031-4dd3-957a-ac6c41f9ec39/download/azerbaijan-gcf-funded-activities.csv",
+      "sha256": "023c689a8bb250b5c1b8dbfed481a34455240ad4ff5c1905e4545fc4cc593b99",
+      "rows": 3
+    },
+    {
+      "dataset": "bahamas-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/bad2f7eb-a7ba-493f-aea2-3dfd7199dd8b/resource/7cc2a3b0-0bba-45c9-a4a3-654be7bcfffc/download/bahamas-gcf-funded-activities.csv",
+      "sha256": "1ffe34bf5382498e8aebce40a1da765de57c3bb0714ee6bb3b601447031d1f76",
+      "rows": 7
+    },
+    {
+      "dataset": "bahrain-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/24b8ae5e-2597-4d01-9daa-f93f2b10b6cf/resource/5b03d3b4-b0b6-4441-aa7f-ed55158e11cc/download/bahrain-gcf-funded-activities.csv",
+      "sha256": "edd2dde1589c398b9102595ec7dd94de4858449273b19f80d09b0a2945d169ca",
+      "rows": 1
+    },
+    {
+      "dataset": "bangladesh-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/a7e796d9-22d1-4b30-8f5d-9c9dd649c0cc/resource/9bef7102-499d-4860-b547-0aa17efcf134/download/bangladesh-gcf-funded-activities.csv",
+      "sha256": "7fc419881d4480764818ce1e006719369ad6d42e55b805e935bcc8d30f8d58fd",
+      "rows": 10
+    },
+    {
+      "dataset": "barbados-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/eeda1d54-8680-44d4-aa80-b67bec656030/resource/7c81beb9-f750-4a3e-96c6-0f120458c222/download/barbados-gcf-funded-activities.csv",
+      "sha256": "cfa15e234aeec329032484896f393295bc4119709ebe630146f87b59677ce1ad",
+      "rows": 10
+    },
+    {
+      "dataset": "belize-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/1672e2a6-8c9a-470b-a97b-799645574524/resource/2dc94ce1-4939-4166-b73f-afa766823476/download/belize-gcf-funded-activities.csv",
+      "sha256": "64239e2f16282c1ba52709d1f466b0725b9933b7a89e04b8bddb52619597e82b",
+      "rows": 8
+    },
+    {
+      "dataset": "benin-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/cbb6c62d-b191-4f32-85cb-4af20aaacba3/resource/e25d225c-bc7c-4edf-8606-c4c1f3b8a756/download/benin-gcf-funded-activities.csv",
+      "sha256": "69cd67340e0c764f1a0e43df58840ba6aedfa72564c2a9c97b5132f8f528cbdf",
+      "rows": 12
+    },
+    {
+      "dataset": "bhutan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/1b3202b9-06af-4749-97bd-debbf2d50a8a/resource/b7e9c788-0a0c-4ab0-97c7-952606801788/download/bhutan-gcf-funded-activities.csv",
+      "sha256": "90393eaafc413bfc0c8fd888c7503e6f76b5a5138c5d144af776c42637531519",
+      "rows": 3
+    },
+    {
+      "dataset": "bolivia-plurinational-state-of-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/7536bb95-8b7e-40d8-b486-fb3f535e69fa/resource/41e96428-2407-491d-9896-175d2cd183fb/download/bolivia-plurinational-state-of-gcf-funded-activities.csv",
+      "sha256": "08a01d00ba4bcef2e8da020f3c38fee3bc45bb6987526195f54729eeada6abcb",
+      "rows": 5
+    },
+    {
+      "dataset": "bosnia-and-herzegovina-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/54553b5c-0356-437f-baeb-d1fbe42686c6/resource/9bc3dcd4-7053-4a22-9073-438bc6da6aeb/download/bosnia-and-herzegovina-gcf-funded-activities.csv",
+      "sha256": "08fcbea5dc6553de1d36b76b1d8a7c28cea07b366c003bd61d2c7ea6b0024712",
+      "rows": 2
+    },
+    {
+      "dataset": "botswana-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/801dc05d-de53-47ed-b1cc-4ad9ecb4ae63/resource/64208825-c1ee-4072-a6cb-8b1e32c239a2/download/botswana-gcf-funded-activities.csv",
+      "sha256": "e2bd2d16cea1642e82f22e489fea554cd584d6ab35ef77a9714faa488f66bed5",
+      "rows": 4
+    },
+    {
+      "dataset": "brazil-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/640a4400-c44e-4ca2-9b6b-5a9d4ff3e12c/resource/8874d752-d83c-40bd-afce-818c56640156/download/brazil-gcf-funded-activities.csv",
+      "sha256": "2f20d06ff141e3dc84669ca0d4a36d802e92ab91ee0d3cdae5e181d91656bf4c",
+      "rows": 21
+    },
+    {
+      "dataset": "burkina-faso-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/e2192e26-c02f-453f-a7e3-422856386d7b/resource/9ca5b0e8-c73e-4944-b207-d7863f6fdc02/download/burkina-faso-gcf-funded-activities.csv",
+      "sha256": "2ef6d6ed08b31c7fd0f72ce81c6dffe36f0d90338c9169c7a6a93173d7ba1013",
+      "rows": 17
+    },
+    {
+      "dataset": "burundi-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/7f1b2e23-0fc6-400c-b9e2-742792f33009/resource/4c985b45-7d5e-4995-b958-e16c856ccaf4/download/burundi-gcf-funded-activities.csv",
+      "sha256": "05c736d3cc0616d164f20511e1b859d14fa7dfec75cb19da2f459e22dda97ea9",
+      "rows": 5
+    },
+    {
+      "dataset": "cambodia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/f464b337-a9c7-4db6-95a3-4c0916a9211e/resource/12f1e0e9-a1e7-49e7-aa48-8057d0f9fc5d/download/cambodia-gcf-funded-activities.csv",
+      "sha256": "1fd9b78ca7c90db32576ef18834e9225dca6500e6ff10168e24b111561adc9aa",
+      "rows": 12
+    },
+    {
+      "dataset": "cameroon-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/26923d33-1944-47c9-b234-3ffe4cb5b17e/resource/309b078d-7f9a-4f9e-b4ff-35ac19a27e50/download/cameroon-gcf-funded-activities.csv",
+      "sha256": "f8ec0659828f04c024a77d62111cec5e6c24dc485d2c6994cd01993eb92535f6",
+      "rows": 9
+    },
+    {
+      "dataset": "central-african-republic-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/2bae918f-b7ce-435a-b876-9fc21607132f/resource/e35ba040-f60d-4090-8fd2-910d04d8cf19/download/central-african-republic-gcf-funded-activities.csv",
+      "sha256": "6a7a57448ce1b8ea984f2036654c012a533a002c6d35445f6a4cb3c1bc24f574",
+      "rows": 2
+    },
+    {
+      "dataset": "chad-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/5e78b452-8198-449e-bc9a-18de3f4a0507/resource/6f4d7659-121e-4b93-b9e5-a7cb60138572/download/chad-gcf-funded-activities.csv",
+      "sha256": "ce94f0a51c8de483d7d2bf50477261a72f6c80ecce9ba0b08ef99043b7ffc35a",
+      "rows": 9
+    },
+    {
+      "dataset": "chile-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/75dcb2ba-4039-496a-b829-79f146540a51/resource/0d098f1b-f529-43de-9011-1bdeb36cac79/download/chile-gcf-funded-activities.csv",
+      "sha256": "be3af27cc25a8d363188959fd378cdab45cbab43b925152dec406eff6c091d95",
+      "rows": 9
+    },
+    {
+      "dataset": "china-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/834ef87b-753b-4c4d-9d5f-7579f5afb2e6/resource/fd610e18-5af2-4ccf-86b2-3a08ec52e1b9/download/china-gcf-funded-activities.csv",
+      "sha256": "f2cc65b06a1f873ffe88e2c2d1e7b4eb1d5e793d0ce4b246775b5585812c8f77",
+      "rows": 1
+    },
+    {
+      "dataset": "colombia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/f405ad02-ea5c-43f4-bdea-d4b344c5b420/resource/d9fa7021-b86e-4675-9284-90d1a754d2f8/download/colombia-gcf-funded-activities.csv",
+      "sha256": "df31108a9baa371b604e484c6044fa712991b9a6d1dc66560e29a91b175c6bde",
+      "rows": 15
+    },
+    {
+      "dataset": "comoros-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/e2bb82a0-5d8f-4ac4-b9d0-d79014f34c06/resource/ef056c29-fc02-4c83-8a14-8ce4e5e99e05/download/comoros-gcf-funded-activities.csv",
+      "sha256": "3746512f2e9a27f171e57574b132d451ab7a5809dfa0248fb5822c45d22bcae8",
+      "rows": 6
+    },
+    {
+      "dataset": "congo-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/f9dfa809-08d5-4ba8-99cc-7eca233d4ddf/resource/4a0910e9-6875-4bda-b53d-fe9f0982bd9f/download/congo-gcf-funded-activities.csv",
+      "sha256": "63c37db8c2df19ad45b1140becabf3fcf49abf4116d1c06605ed8f99b5049b34",
+      "rows": 1
+    },
+    {
+      "dataset": "cook-islands-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/c370a503-2685-42bc-a8bb-c202db7316f3/resource/e1d83bf8-fec6-47ba-b7f2-9bea40a768e8/download/cook-islands-gcf-funded-activities.csv",
+      "sha256": "cb388f7d88378bf0d539f4fd50421fd3bb93028d25840140c4f4a42616e2c78f",
+      "rows": 5
+    },
+    {
+      "dataset": "costa-rica-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/e6486392-9acb-4cc3-a3be-9d921ef00b1d/resource/ff0033e1-2d21-44fb-a80a-8dfa887f98f7/download/costa-rica-gcf-funded-activities.csv",
+      "sha256": "42321c1f1432543413468b98588dc00afdc6931e83f88e4f21513182c4efa70d",
+      "rows": 16
+    },
+    {
+      "dataset": "cote-d-ivoire-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/a64f4cc0-afc0-4c21-9330-887f748856d7/resource/5fc97d73-5c62-4f99-bb2a-7d6bef71f78d/download/cote-d-ivoire-gcf-funded-activities.csv",
+      "sha256": "08c651edc2c838320b0a3828b839511fd16a06c2f55bc4c34036cf8afbed02df",
+      "rows": 21
+    },
+    {
+      "dataset": "cuba-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/0b0ac476-4468-41c5-8521-7ab8e3de22e5/resource/b716e797-4ff5-4fb0-978e-a34aefd6c606/download/cuba-gcf-funded-activities.csv",
+      "sha256": "c0c9dae52f305744369ab29feb3e24a43fd86db912693383f8fa2179c71cddc2",
+      "rows": 2
+    },
+    {
+      "dataset": "democratic-republic-of-the-congo-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/2c10a275-a007-481c-b08d-55bddc38161e/resource/04b13aa0-811b-4bfc-9831-bc7e711df028/download/democratic-republic-of-the-congo-gcf-funded-activities.csv",
+      "sha256": "d14f2c9f06e26e6f01d17d73de1c27bee071d73fcdcbc237848a91a641e41c5a",
+      "rows": 12
+    },
+    {
+      "dataset": "djibouti-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/2105e7ef-d77c-4392-b733-2a1def24ff55/resource/aa4bcf71-80b2-4ab2-b3d3-16802b0681ea/download/djibouti-gcf-funded-activities.csv",
+      "sha256": "1d368f60d71fcfa48e0e99408da71c857ca2566eeb5ebea555d87c21dd15dd45",
+      "rows": 7
+    },
+    {
+      "dataset": "dominica-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/c26a2e99-233c-4e5c-b58e-148d93cae6bd/resource/36414e8c-06b8-44c5-ad8e-78803304ae10/download/dominica-gcf-funded-activities.csv",
+      "sha256": "f7a6037c17b6f49933bf86cea9e502b81449fb5b327aaf100e03ce2d0ccc2d9d",
+      "rows": 6
+    },
+    {
+      "dataset": "dominican-republic-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/2cafbfdd-a038-476c-b97f-fb734ae224d5/resource/638f25db-6663-424c-8282-ad5c559533fd/download/dominican-republic-gcf-funded-activities.csv",
+      "sha256": "dce7be5b6c375d57618e2aec1dd390863e74ebcad75a42b141fd4b3be5878375",
+      "rows": 13
+    },
+    {
+      "dataset": "ecuador-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/0ea93867-4a29-411d-b17a-78e0021bc105/resource/b3388de4-857a-4cd1-b6d8-6e9a9e6a3981/download/ecuador-gcf-funded-activities.csv",
+      "sha256": "9386dafe5df5ab35cbf3f641792cd70fdb0f2fdf1c5432feadaa78ee80517459",
+      "rows": 20
+    },
+    {
+      "dataset": "egypt-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/c50046d1-b4a5-43e9-98a1-750859a282d5/resource/41a6a439-939c-44c4-94ae-7913ca18cc80/download/egypt-gcf-funded-activities.csv",
+      "sha256": "1609b31955dce1bcb19d09efbe6e1c6badab711c29f22378d89429e20beb17fd",
+      "rows": 9
+    },
+    {
+      "dataset": "el-salvador-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/bf1a2fa2-7528-45e7-914e-cebbd8b30480/resource/1c2b473c-26db-4d6b-8529-f11f681bc3a6/download/el-salvador-gcf-funded-activities.csv",
+      "sha256": "0eeb77cbdb8a2a8a991019ccb68d2f25b9329f3d0c09d472aaf618ce0e267aee",
+      "rows": 10
+    },
+    {
+      "dataset": "equatorial-guinea-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/961d8e01-ec58-4246-a8c5-a6ef70f35ca5/resource/659d7209-dcc6-48d8-9631-2fb92164f467/download/equatorial-guinea-gcf-funded-activities.csv",
+      "sha256": "23e1beaa062c3d57e0a982c83945e930a2b0e802de08cfaf83506b9e306c51b9",
+      "rows": 1
+    },
+    {
+      "dataset": "eritrea-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/fd81820b-b131-4fb1-9e5a-afa983cd61fb/resource/09631a64-b622-4bdf-9d91-bffd56379250/download/eritrea-gcf-funded-activities.csv",
+      "sha256": "e374c2eb899a450f81ca4559b2f4edc5f9c7286775f95ae3b566433038dadc09",
+      "rows": 2
+    },
+    {
+      "dataset": "eswatini-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/9ea98064-16dd-49a8-836c-51d6ba5261a4/resource/c024cbcb-5023-4a22-bb38-e1111ffd4ab8/download/eswatini-gcf-funded-activities.csv",
+      "sha256": "b6c6e18f93e351fcd30bd493ff204cafe06659fbef23c990d05f438114d842f1",
+      "rows": 2
+    },
+    {
+      "dataset": "ethiopia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/65aa4e41-8d3c-471c-8b17-59cfb68da71f/resource/29b2b7aa-ab31-49d7-9212-d0694fc7b3fe/download/ethiopia-gcf-funded-activities.csv",
+      "sha256": "7eb40cb9b8b16381f02c6e434ab59235ad58616f220ac1d7a6af7cf0a163a8ef",
+      "rows": 14
+    },
+    {
+      "dataset": "fiji-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/88a9b016-9c81-43ba-93f0-7251b0589e2b/resource/ed2f9e75-d506-41b2-9881-52789d443d6a/download/fiji-gcf-funded-activities.csv",
+      "sha256": "c90941d7d6ab853085856e502708a34a89aae222b8b41ff1e5e2c64c22b37088",
+      "rows": 8
+    },
+    {
+      "dataset": "gabon-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/ee2e92c2-15ee-4b6b-90c4-84ea9262f302/resource/32578b18-5b79-4876-a04a-6287da684fb3/download/gabon-gcf-funded-activities.csv",
+      "sha256": "26d5e703901a1d916e1528c5a2b7a4a35a5f6e86db099ba93191942cdd2dc5fe",
+      "rows": 6
+    },
+    {
+      "dataset": "gambia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/9640a60d-00d4-4c1f-8652-26fe98eb033c/resource/7943b1d2-9c4d-43e3-98d2-d8b4cce5ae01/download/gambia-gcf-funded-activities.csv",
+      "sha256": "13b7bf0a66631091936aec796498c5edaf530cdd38536d109eaf74dea2abf185",
+      "rows": 4
+    },
+    {
+      "dataset": "gcf-accredited-entities",
+      "url": "https://data.humdata.org/dataset/77cf7290-26d9-4c91-946e-d7bb4c3bf6c7/resource/7d6939c8-65d1-4ac8-a331-69da37a920cf/download/entity-funding.csv",
+      "sha256": "7933cb0483d127438087abf0f3e1d0ec24e47b879a64f24ea38cd6d2a6ceb3e0",
+      "rows": 93
+    },
+    {
+      "dataset": "gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/c6245ed1-daef-4fb0-af24-1f25862aa83b/resource/6de20bb3-be16-4edd-875a-5c7243f5294d/download/climate-funded-activities.csv",
+      "sha256": "89233bf5c77aff402862e744911d88df236f9983be9507f338fa1a667e87dda1",
+      "rows": 372
+    },
+    {
+      "dataset": "gcf-funded-countries",
+      "url": "https://data.humdata.org/dataset/b5a8304c-589a-4459-87b8-36708bfe20a5/resource/1890d25c-e299-406e-8caf-022ed643fff2/download/funded-countries.csv",
+      "sha256": "9a8a54433040ba3e7ec3528e260b418ad01fd343244081d12548dd3eb61200bd",
+      "rows": 136
+    },
+    {
+      "dataset": "gcf-readiness-programmes",
+      "url": "https://data.humdata.org/dataset/af713258-dc39-49b5-b7de-20c213f18f8f/resource/d1496a79-f2f8-4b43-b3da-37c4d7d2f2eb/download/climate-funding-readiness.csv",
+      "sha256": "13d226d31f2be8af1f72699df4d88f46bb246f7cb06d9f2bee4c37630235c281",
+      "rows": 875
+    },
+    {
+      "dataset": "georgia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/a7571a8c-c03a-48e1-a501-01798999f10e/resource/781c5b7b-fbed-418e-8d9f-3624c2ff8bc0/download/georgia-gcf-funded-activities.csv",
+      "sha256": "c584d02a62578ca34d3c253a2aa7cc95c427b96ff2f5bf8db1d04e228fbacd0e",
+      "rows": 8
+    },
+    {
+      "dataset": "ghana-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/cc8d0e09-cdb7-44c7-9900-0c4c32dbce47/resource/6b99e026-b993-4c80-8c85-da293f4f6575/download/ghana-gcf-funded-activities.csv",
+      "sha256": "ee65fe543d39108b34b58deb0182aec263144a1aa32f4a7219dd00126a44d345",
+      "rows": 13
+    },
+    {
+      "dataset": "grenada-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/2a0284b7-f21a-488c-9d03-9aa78b1151b1/resource/012b8ce5-f59d-4ccd-994e-d3424e2ad21b/download/grenada-gcf-funded-activities.csv",
+      "sha256": "d06cd03d55661293e44b1a47db90fc6d5cd07065d70012d03957998eb6a1d5c1",
+      "rows": 4
+    },
+    {
+      "dataset": "guatemala-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/c4694c1e-6317-473d-bf8f-4a1bef699633/resource/d9fccd03-f777-462b-9fc1-c36c9a7f214a/download/guatemala-gcf-funded-activities.csv",
+      "sha256": "57fd956160c3f3fc689c9821dea8f0c679995036ee92464702281e7445e51692",
+      "rows": 14
+    },
+    {
+      "dataset": "guinea-bissau-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/d0d7b10d-6d02-4a35-b798-40b0e9facc96/resource/9549cf16-3539-4943-8591-dea5788fd602/download/guinea-bissau-gcf-funded-activities.csv",
+      "sha256": "b6d99c2ad9a346ff7ccd7ecb812566a35cf445f0c5ee98c3b3b27bc5c3b6d3b5",
+      "rows": 4
+    },
+    {
+      "dataset": "guinea-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/ffb35e4c-fd97-4b38-89c8-f23f21f1a609/resource/3c5b47c0-7177-4d46-9910-a09983f2de92/download/guinea-gcf-funded-activities.csv",
+      "sha256": "d37e67e9d8cc6984129e7cbdb28274e554175c1c0dc03261954e457215446830",
+      "rows": 8
+    },
+    {
+      "dataset": "guyana-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/09a12c47-0320-4374-a356-28754b9aee1c/resource/69c7d891-4bb8-4df3-93c2-5c016b8d4cd0/download/guyana-gcf-funded-activities.csv",
+      "sha256": "dd28972bd714fa3bff42db467d7daa423484dd404ca35cd107d37baf8d75f9a5",
+      "rows": 3
+    },
+    {
+      "dataset": "haiti-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/611f9367-3ffc-4d22-be86-f5340f7203a1/resource/3a76c39c-8fcb-457f-be87-6cb80beb09b6/download/haiti-gcf-funded-activities.csv",
+      "sha256": "f4338f6d107181c8f0c6886a284fa16f83898b3a14553dc17430856713be2d3a",
+      "rows": 5
+    },
+    {
+      "dataset": "honduras-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/d71c56c4-1a76-4a2d-a9aa-add901e54b78/resource/92c5890d-9361-4475-99e3-9cf9332221d9/download/honduras-gcf-funded-activities.csv",
+      "sha256": "3a709f1108b5663efad4bf9b8267d47c40148a5d3f89ead0c4e3e42784be2edb",
+      "rows": 7
+    },
+    {
+      "dataset": "india-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/452c739f-a067-4c20-a53c-7b48b5babca5/resource/dc32369a-fd3a-4d1b-a90b-1a94b7032074/download/india-gcf-funded-activities.csv",
+      "sha256": "473d42c8370c1cbdb17eb6e8b0b50eacd9705b6135e5aafd2c6bf8e6339addb1",
+      "rows": 16
+    },
+    {
+      "dataset": "indonesia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/859ebe1d-ec33-4ba5-bd4f-7a79437e4949/resource/87deb534-314d-438d-88ed-0848d4ff863d/download/indonesia-gcf-funded-activities.csv",
+      "sha256": "1efdbbb92dacda666f6d35e0d18a441096869f1250c163bf7a5399f2750f40c3",
+      "rows": 22
+    },
+    {
+      "dataset": "iraq-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/e71538d1-ce02-468d-8674-b982a65a6a39/resource/c25c2a50-9bf2-4dda-bc03-78e9c41aaa14/download/iraq-gcf-funded-activities.csv",
+      "sha256": "4fa2284543f5a075b1de26a32230c1505e7b477843c936c4579e83cff7677f49",
+      "rows": 2
+    },
+    {
+      "dataset": "jamaica-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/f90a4241-c87b-4ef3-ad81-901d5ff7ad7a/resource/f36581a9-95d3-4c4c-ad98-1d3ccd45af39/download/jamaica-gcf-funded-activities.csv",
+      "sha256": "e5b77d18f94f161b005b9bce6f6bdcad52f3ecb208a5a1e86e70162799843ee5",
+      "rows": 8
+    },
+    {
+      "dataset": "jordan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/0c42df47-1f4c-4c3b-9eba-863f8477edf9/resource/19927f1b-3c54-44c0-a15c-2d67c040869f/download/jordan-gcf-funded-activities.csv",
+      "sha256": "50285ec803d63a8b9be87d3802c9a53371b2e3a32fdac09eda58a2c396bfb2d6",
+      "rows": 11
+    },
+    {
+      "dataset": "kazakhstan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/779c4b0d-6233-4768-8790-0f1358c4b984/resource/e715bff5-e569-452c-92b9-79f01f04d412/download/kazakhstan-gcf-funded-activities.csv",
+      "sha256": "ff3e072e5306a41902915be7441554180444fd4a4f49b2ad93c469b103f8710c",
+      "rows": 6
+    },
+    {
+      "dataset": "kenya-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/4fb56417-9cdf-4f8c-9727-50aac4dc5c82/resource/c9a15572-a958-4acd-8ce2-6ee6b6f4ecd5/download/kenya-gcf-funded-activities.csv",
+      "sha256": "4ce9e83b62b75d455d7da85ae081ca0542e3d536139bfde179feb345709d837d",
+      "rows": 29
+    },
+    {
+      "dataset": "kiribati-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/dade70ad-7ed2-412f-88ae-3258e0cb7ac6/resource/026c9a5a-421e-437b-a2f5-6b453a63a4c1/download/kiribati-gcf-funded-activities.csv",
+      "sha256": "171ff5f20503b27383f9b0735bd8a1f8cb31bcaa7933e9366849b6490a93561b",
+      "rows": 2
+    },
+    {
+      "dataset": "kyrgyzstan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/9258f6af-7ac9-4fc4-a904-f979a976ec3b/resource/9e84bb5c-cdc5-4ca2-9c04-344e234838a9/download/kyrgyzstan-gcf-funded-activities.csv",
+      "sha256": "864f8409b86278fcf0caf27c353401bcf82001025d85f02180be4e0bd4c02387",
+      "rows": 7
+    },
+    {
+      "dataset": "lao-people-s-democratic-republic-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/1f6e40ed-a18a-46d5-ae5c-6495d2d4b054/resource/14f9e811-62c1-4fc1-b028-68aa0c2ada6b/download/lao-people-s-democratic-republic-gcf-funded-activities.csv",
+      "sha256": "4599e51778e1ae7cab45c5f493da42b2d007f5227adc22ff8882356904f411a7",
+      "rows": 11
+    },
+    {
+      "dataset": "lebanon-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/8c3bd9b4-61c3-4b10-935e-fc9e6f77f723/resource/f5b0087e-0808-403b-9906-1e6a31e0caed/download/lebanon-gcf-funded-activities.csv",
+      "sha256": "62c7847c8398b2caf0ba45df9575cebf82a3326fb6f40528b0e5c48ef5ab1099",
+      "rows": 2
+    },
+    {
+      "dataset": "lesotho-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/bc3468af-6e6a-4ff8-9a51-ef72a3240160/resource/20f6d859-e2df-4fce-8f74-065f1b1a6266/download/lesotho-gcf-funded-activities.csv",
+      "sha256": "c03a875c1ae1f58fb1480d112d1df4a7a6c176b0e6d0c0bf3bdac341fa20227e",
+      "rows": 4
+    },
+    {
+      "dataset": "liberia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/d06e074f-3928-4f19-831a-3010dc8fe2fb/resource/6a3d4b61-0f19-46b1-94db-833859b75d4c/download/liberia-gcf-funded-activities.csv",
+      "sha256": "9c743e9c60ebc15caa50abff69bfd20ae7c02826e10e4cefb269e576b61213a7",
+      "rows": 4
+    },
+    {
+      "dataset": "madagascar-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/4355e743-adb6-46d3-98b5-342d85a1cdd7/resource/9210c2d3-df6d-4267-be08-af96b88e1f04/download/madagascar-gcf-funded-activities.csv",
+      "sha256": "adae1851a612087f64ef41261c4afd5d62fe021d8c1c305157e2ca63c3dc9734",
+      "rows": 12
+    },
+    {
+      "dataset": "malawi-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/b003e811-fc37-4e70-9991-15205ec9aa4a/resource/e0fd92c8-750c-4ed2-bddd-e643ff74b0c4/download/malawi-gcf-funded-activities.csv",
+      "sha256": "845fe6bf3704935ec5a1ceb1ff0e479f48be3c7665cc12f8dbf9f0d1f76344e7",
+      "rows": 9
+    },
+    {
+      "dataset": "malaysia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/738290a9-6d5b-49d3-9422-0d27df37bf57/resource/c938458b-ec47-445f-a539-6d85ab016eb4/download/malaysia-gcf-funded-activities.csv",
+      "sha256": "8ee6bd935541874e1660647e883b0707c81c86df4901d4315b8efdb9ad1b74ba",
+      "rows": 3
+    },
+    {
+      "dataset": "maldives-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/ca833870-fa8c-483f-8dc4-ad6751e8b320/resource/e7a53805-3533-45d7-b669-e6a691d1594b/download/maldives-gcf-funded-activities.csv",
+      "sha256": "64bb975c979e5d576dcf60339558ed39bf4af003fcd08fe283afa506c01ab304",
+      "rows": 4
+    },
+    {
+      "dataset": "mali-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/de6046a3-f3f6-4784-bc06-747d713cdd82/resource/2564412f-c8e6-4271-9cce-a50364e3b0bd/download/mali-gcf-funded-activities.csv",
+      "sha256": "d82f4a15258b2001ed6037b2d3d84571a668a49c789bdd01b6378f6c0daa61c1",
+      "rows": 14
+    },
+    {
+      "dataset": "marshall-islands-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/469f17c5-3704-4acc-9db2-dd75c8ed85ae/resource/a7ba2b42-e657-4506-8cf2-cc288db183fd/download/marshall-islands-gcf-funded-activities.csv",
+      "sha256": "79116b7869022348cc3a75c67af417cd4fedef5b39ce1191e3f774537035eb2d",
+      "rows": 7
+    },
+    {
+      "dataset": "mauritania-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/063c8b78-586d-46c3-9ec4-65d8c415584f/resource/f13069af-dcca-48d7-9a50-b4aa6d4d9179/download/mauritania-gcf-funded-activities.csv",
+      "sha256": "e64c7091dbbb4f690cabbad18924a8e214ce2700dbcf4c2d9c0a3aba1479a88d",
+      "rows": 9
+    },
+    {
+      "dataset": "mauritius-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/817bc194-3b66-447c-ac9a-9a4aa03789c1/resource/43e1bf4b-0978-4907-8f0e-2f37c3e4ae59/download/mauritius-gcf-funded-activities.csv",
+      "sha256": "c40f2e7228f6e9a94132212a70592c44faa8100672c3a7eb84f3326909158fe2",
+      "rows": 7
+    },
+    {
+      "dataset": "mexico-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/ba23f806-ef3c-47c1-999c-c992b0b59945/resource/45bd0266-ec4b-415f-9ccc-c1f98f23dadd/download/mexico-gcf-funded-activities.csv",
+      "sha256": "23945f4b311687aff8a782a6cfda083b26ba2eae74d6abefa02428507da968cc",
+      "rows": 14
+    },
+    {
+      "dataset": "micronesia-federated-states-of-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/49205341-f608-4daf-9552-69e9ad1ea495/resource/2f5f1d88-12a2-4145-8c83-c6415013e956/download/micronesia-federated-states-of-gcf-funded-activities.csv",
+      "sha256": "b0db47bdcfba6f8c243d199da1629a38ea9fba5ab5de6806dd03093a88b269cf",
+      "rows": 6
+    },
+    {
+      "dataset": "mongolia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/e569cee3-e717-46dc-bd4a-fd36dd2ac463/resource/7f75d935-6054-4fc4-9459-1327261f5fe8/download/mongolia-gcf-funded-activities.csv",
+      "sha256": "ab676e2fb668a8db762bdadbd9195916712b96c208e32d0cfb83d255631aefb4",
+      "rows": 14
+    },
+    {
+      "dataset": "montenegro-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/fea06a03-4c87-4190-9326-40eff1255d1d/resource/baf7c2a2-ed25-4ea0-bb0b-318fdf1842b5/download/montenegro-gcf-funded-activities.csv",
+      "sha256": "62c7847c8398b2caf0ba45df9575cebf82a3326fb6f40528b0e5c48ef5ab1099",
+      "rows": 2
+    },
+    {
+      "dataset": "morocco-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/752c4d45-e3c3-417d-88ef-8400e753ec08/resource/901565aa-fefa-4143-b279-e886b582adb5/download/morocco-gcf-funded-activities.csv",
+      "sha256": "065b54522cc3a8e35c6b4feada5a61a605d15ebd6a9ff8e2a3d7e346aa021642",
+      "rows": 17
+    },
+    {
+      "dataset": "mozambique-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/bfc9eca4-4c38-41af-a9ec-480d1397a2fa/resource/0ac8fbbc-07dd-447d-85d1-3cf08ef1f510/download/mozambique-gcf-funded-activities.csv",
+      "sha256": "9fa7fd1152ba4a7d57d05b522b1ff0e443fea4dd83551504494ad292a81db95b",
+      "rows": 10
+    },
+    {
+      "dataset": "myanmar-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/427f7b34-c860-46a7-b5d1-9ae4f9a949cd/resource/fd04dc62-abab-4fcb-bf2a-49cef02f636d/download/myanmar-gcf-funded-activities.csv",
+      "sha256": "62c7847c8398b2caf0ba45df9575cebf82a3326fb6f40528b0e5c48ef5ab1099",
+      "rows": 2
+    },
+    {
+      "dataset": "namibia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/ff84577c-4b89-4093-844d-356f9cc02bc9/resource/82f5da95-6fda-411a-9b64-218c1d9c8560/download/namibia-gcf-funded-activities.csv",
+      "sha256": "2a22452285e54dd12a906b230f081a47398909dce6b2415e7dbae5015094eeca",
+      "rows": 11
+    },
+    {
+      "dataset": "naoero-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/e5bdca55-e784-4062-9c17-d7bb267f4333/resource/a739e69b-7134-4519-8e8e-f58f15579929/download/naoero-gcf-funded-activities.csv",
+      "sha256": "0d38d228798c27fd80e4c404479ea7f082c6dff3564c116e24ed7bc5a871f645",
+      "rows": 3
+    },
+    {
+      "dataset": "nauru-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/ee0a46cc-0581-43eb-b43a-096c920c6102/resource/c81ff46a-3ac2-444f-85dd-670b2f13767f/download/nauru-gcf-funded-activities.csv",
+      "sha256": "fd9c5a969f4a406682e1b12a6871925455da67622d5d6c7f8a1ca1fbb41e7f64",
+      "rows": 3
+    },
+    {
+      "dataset": "nepal-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/43b32088-caa1-4c33-ad77-5a0c2c487a8f/resource/d221c344-679e-4aca-b6b1-3f959881b4ce/download/nepal-gcf-funded-activities.csv",
+      "sha256": "be57ec5f6b11795728f044b99346deeaaf3926ef3a55611399da2d2451f411f5",
+      "rows": 6
+    },
+    {
+      "dataset": "nicaragua-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/828f1c4a-70b9-4a0c-b7bd-2ed1e2c22a7a/resource/c49d0b5b-c86c-4bc8-9bb4-e898b5d9fa20/download/nicaragua-gcf-funded-activities.csv",
+      "sha256": "83663b44fc11432dd0f53642fe7c2421d136a0c966a4eacae2f0f4041c2a073c",
+      "rows": 3
+    },
+    {
+      "dataset": "niger-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/8553a88d-ba45-45b8-8795-77ce75ec9f13/resource/d50d9326-0493-4890-814a-9b13b5e1af6b/download/niger-gcf-funded-activities.csv",
+      "sha256": "439a497a13ef031483a536a8d4dfb2d0bb395d990c15ac0b976d1b315af4d895",
+      "rows": 12
+    },
+    {
+      "dataset": "nigeria-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/bcc988ff-a57e-4c0d-b5c9-892ecfe19370/resource/a0a59f55-29df-4ed2-a00d-b03d7c6f4e01/download/nigeria-gcf-funded-activities.csv",
+      "sha256": "2472de145e992fd9bbc89b97bd6449712f42e0d230c4153132227c04c8e89be1",
+      "rows": 20
+    },
+    {
+      "dataset": "niue-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/70b6f979-3720-4eeb-911d-8fd48074d8ab/resource/97e082fe-74fe-4bea-ac39-8b50ff2078ba/download/niue-gcf-funded-activities.csv",
+      "sha256": "294f4c51d5058de6e05acc869d6fee42be3ab52824f4216c0b6950f24c48d5a5",
+      "rows": 2
+    },
+    {
+      "dataset": "north-macedonia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/344d8c1d-d29e-4a24-8c09-636def1c9d0d/resource/c3ff8fae-49cf-4593-ab8f-77430060e4c2/download/north-macedonia-gcf-funded-activities.csv",
+      "sha256": "eb33903158543d369e00332cd7a507351ea67e541d2a39db7b83b51cde0d535c",
+      "rows": 6
+    },
+    {
+      "dataset": "pakistan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/c7e91cf6-f9b4-4493-9836-93b5aee9476b/resource/951517c4-272e-4ff6-83ea-8152e964d3e4/download/pakistan-gcf-funded-activities.csv",
+      "sha256": "c9e6f54e6b81343b30980fd54eb885d13972faa8c045f99500a9882d6b5b201b",
+      "rows": 11
+    },
+    {
+      "dataset": "palau-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/30592ec4-af95-4ac9-bfbf-fef10af17eef/resource/18860177-0dfb-45e2-b0c6-7e12a4ea8537/download/palau-gcf-funded-activities.csv",
+      "sha256": "d6a248224c26efcc7fb069ce0e7b105f5639318c5542030d7ad8c39655c2a40b",
+      "rows": 3
+    },
+    {
+      "dataset": "panama-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/b4a24024-146b-4351-b03a-7c9aeb920336/resource/e0ec7288-d897-46f5-ad2c-9c396fc892bd/download/panama-gcf-funded-activities.csv",
+      "sha256": "1d4521faf67a8b7686b59f77ea06901d68d94eb1ace42c91ad2d0586c96441ea",
+      "rows": 13
+    },
+    {
+      "dataset": "papua-new-guinea-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/82fdc0c1-b6cc-4405-b668-cfb72c855df8/resource/ee5679f6-06ec-402a-82fc-bf0540f605b0/download/papua-new-guinea-gcf-funded-activities.csv",
+      "sha256": "76bea6d880cf51f380c2c10f89e386a19e41f866e2056e5a515cde36926e5806",
+      "rows": 6
+    },
+    {
+      "dataset": "paraguay-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/a3360bbc-fa4e-4e8b-a44c-a2b82c693194/resource/ed0a815b-5b45-4f5f-84ed-8a30dd2cfc47/download/paraguay-gcf-funded-activities.csv",
+      "sha256": "c4561470311606bcae7a04657e7fc8a469c490a858f53d444954c0478da3b176",
+      "rows": 7
+    },
+    {
+      "dataset": "peru-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/b384236e-b572-4b2f-b4cf-8433c250e48c/resource/23a60ef8-d903-43ff-a733-724af9007ddd/download/peru-gcf-funded-activities.csv",
+      "sha256": "e9d97f7b21ec3f2191bfad19eb030902edea7de750272cad1497c0a292f50fd8",
+      "rows": 17
+    },
+    {
+      "dataset": "philippines-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/d2582e1c-8ada-4b2a-b904-c192d52544a6/resource/8b26929e-d7ef-4121-b746-5a57989c7754/download/philippines-gcf-funded-activities.csv",
+      "sha256": "41f5a1af6e7e188c76fd1f03015575d8096e47fbb3b56f3292125e3455c50d87",
+      "rows": 13
+    },
+    {
+      "dataset": "republic-of-moldova-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/c73b0d77-bff8-4c1f-9d07-2a6c947b61b3/resource/a3ef7a4a-8f7c-47b4-8e3d-1f2f34430353/download/republic-of-moldova-gcf-funded-activities.csv",
+      "sha256": "216369d9584868fd9ac3948c6392ec3ba55f334c8270705fb396503b5ada2e56",
+      "rows": 3
+    },
+    {
+      "dataset": "rwanda-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/7278a268-7f21-466b-917a-27b43d03990b/resource/670f0877-a081-4260-a754-103059414607/download/rwanda-gcf-funded-activities.csv",
+      "sha256": "bcf53d1a6b18d7fd8935916fd2f6ed41ca1b19cb62a74d4082c69f5bff380a35",
+      "rows": 18
+    },
+    {
+      "dataset": "saint-kitts-and-nevis-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/81ce28f5-1fd4-4e36-a12d-acd5d9ee5991/resource/b89c41b1-4703-407e-ad2c-1b54a92b1cc4/download/saint-kitts-and-nevis-gcf-funded-activities.csv",
+      "sha256": "2120a919ff28b9e664331735138bd85f65c763b39f87fe3097900c1279ac93a2",
+      "rows": 2
+    },
+    {
+      "dataset": "saint-lucia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/77336162-001b-4c87-b89c-17681da40cab/resource/7207e745-1476-492a-97d1-b7993c1d1106/download/saint-lucia-gcf-funded-activities.csv",
+      "sha256": "6502a37148fddbfb9990c80948461fd5e85990bb730e733637f053f1441294a8",
+      "rows": 3
+    },
+    {
+      "dataset": "saint-vincent-and-the-grenadines-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/e5c3b2fd-0942-4e3a-b07a-5db60a514eed/resource/94992e35-6a00-4dea-a6b0-3d6323a525ec/download/saint-vincent-and-the-grenadines-gcf-funded-activities.csv",
+      "sha256": "2120a919ff28b9e664331735138bd85f65c763b39f87fe3097900c1279ac93a2",
+      "rows": 2
+    },
+    {
+      "dataset": "samoa-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/47dbf523-1439-4114-8cd9-0a9288bd8be1/resource/5fa4bd6b-11e4-4546-a2a4-74dc796f1968/download/samoa-gcf-funded-activities.csv",
+      "sha256": "8a26890a59e9883f3ca252a81da37bda7c707c5b69ab0db5968d8d048c2ee1ef",
+      "rows": 5
+    },
+    {
+      "dataset": "sao-tome-and-principe-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/60c234b2-a3a7-4059-88d4-5eca1aba565f/resource/0c7b3a77-c34e-4bde-9aa2-5d96a75e50b7/download/sao-tome-and-principe-gcf-funded-activities.csv",
+      "sha256": "f01961ab9cfd409942e3b4d0f23021c846f12cd635bc65292419cadbb9f82fec",
+      "rows": 2
+    },
+    {
+      "dataset": "senegal-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/fa0a6a93-accd-48a3-bb0a-e80f732d1d19/resource/70a11719-9511-4723-a2b9-3770e40b747c/download/senegal-gcf-funded-activities.csv",
+      "sha256": "6b6171d96805fca69fc889eeae6f455b083ff845dbd8bed3d834ab930185dfe9",
+      "rows": 19
+    },
+    {
+      "dataset": "serbia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/902428d7-2885-4dae-af88-e1dc08cf0a7a/resource/5413454f-2492-4205-9f23-48d80f7e9318/download/serbia-gcf-funded-activities.csv",
+      "sha256": "3d89f6a83b3b924ff9e51e760649426709d48494a1d9e6eb81093d9121373660",
+      "rows": 5
+    },
+    {
+      "dataset": "seychelles-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/2a396ec3-6ec3-4ca4-8f86-3a04447cd26b/resource/1674f696-9568-4971-a789-f6d8966de7d7/download/seychelles-gcf-funded-activities.csv",
+      "sha256": "ffbcd86c3c355f9ed74a4b3d2e25444d09eb935385dd92ef2ee4120d04e506d5",
+      "rows": 4
+    },
+    {
+      "dataset": "sierra-leone-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/5d5c4bc1-8a16-4c9d-9e7f-eb2d96a0cc8b/resource/f482cf8e-b9d1-455c-9294-43d5b648debd/download/sierra-leone-gcf-funded-activities.csv",
+      "sha256": "f4da08a88d4f6bb1b26613e203efc1074b0bbfe075890ddb7a06e09b0ac18755",
+      "rows": 8
+    },
+    {
+      "dataset": "solomon-islands-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/694acf7b-4d3e-49bf-929e-339301aaf9db/resource/de084fda-8454-44a5-96f8-bb18b0a1eebc/download/solomon-islands-gcf-funded-activities.csv",
+      "sha256": "19aa7dc44a45164b89ddc1c0a2b9a1181545133bf7784a6a2a90c010e32fcfc7",
+      "rows": 3
+    },
+    {
+      "dataset": "somalia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/9b3ac121-8674-4864-8a76-53d61c2ebd87/resource/bae9442d-2c9a-4b15-a1e4-66437395fefe/download/somalia-gcf-funded-activities.csv",
+      "sha256": "675638ce34688b1d4484520cd37ae313ac05c41a7f784667158be14a9a8a2128",
+      "rows": 7
+    },
+    {
+      "dataset": "south-africa-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/f8befae2-a161-472c-adb4-ab7487b7cf12/resource/b2b43cbd-68e4-43d2-807c-4e6bdf2ab5f5/download/south-africa-gcf-funded-activities.csv",
+      "sha256": "a8a4d909cf8b9c00d3c602e1af42b9bb82967ef2e702f7b262230fd553fb2733",
+      "rows": 14
+    },
+    {
+      "dataset": "south-sudan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/01d6a355-10eb-44d4-8e4c-d7005f1492ed/resource/24997b89-bc23-486a-89af-32097b8c7fc8/download/south-sudan-gcf-funded-activities.csv",
+      "sha256": "979fe0281026dcbfc3223ab99e7950fd6e290fd904bb2990d0ace154fb537440",
+      "rows": 4
+    },
+    {
+      "dataset": "sri-lanka-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/1f795a90-a781-47a9-9214-775766999af3/resource/df2948e4-65be-43f0-bcb8-ea062a00c252/download/sri-lanka-gcf-funded-activities.csv",
+      "sha256": "32f25a500e70a54c503d13f68d8f3b6b7ba6ebdef9c7e43d20e6ac7f6e674325",
+      "rows": 5
+    },
+    {
+      "dataset": "state-of-palestine-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/98b6a116-2f65-41c4-9e4c-c293c2c97417/resource/292dbde4-b967-4708-8d9b-7b0f113afd86/download/state-of-palestine-gcf-funded-activities.csv",
+      "sha256": "0f7310ce8f0ca62971340f70623ecd8a05256a11ca04fa3aad8a3b5ea6456ca3",
+      "rows": 1
+    },
+    {
+      "dataset": "sudan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/6fccc56c-c4c1-4fc5-852c-931318020cea/resource/e15299bd-bc26-4352-a36f-ce750b36ccee/download/sudan-gcf-funded-activities.csv",
+      "sha256": "e87d2990426a06c730e99107a25678563e6961019bab93d211e9a86d070d9352",
+      "rows": 3
+    },
+    {
+      "dataset": "suriname-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/543bba9e-8752-4b0a-9ea0-6a55db6fe318/resource/5ae25779-b5c2-4ad0-984a-0826c3265965/download/suriname-gcf-funded-activities.csv",
+      "sha256": "16aa830be777ff4259cf9e062b06c4141883d1175481adf8dd52f658ffce9eda",
+      "rows": 5
+    },
+    {
+      "dataset": "syrian-arab-republic-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/4e43102e-0c0b-4d06-b448-a1f241e72f73/resource/b8008273-2afa-43de-a13c-2b8f82d0ba89/download/syrian-arab-republic-gcf-funded-activities.csv",
+      "sha256": "3acd3b95547fb6bbb5108a95b4d3da4720b4d12125a38ff2163003d6d6b7ba50",
+      "rows": 1
+    },
+    {
+      "dataset": "tajikistan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/16f6f95c-b10e-48d0-bf05-bd04b919cd69/resource/6bc9d1bd-473c-4fa1-9009-f8cfa33caed4/download/tajikistan-gcf-funded-activities.csv",
+      "sha256": "60471f9e9de3bb0afc6e4fdfab997261747c144162575a8a9bc7895c4216efba",
+      "rows": 11
+    },
+    {
+      "dataset": "thailand-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/e6dc5309-6fad-4cff-8284-d97f8aab0a8f/resource/5c06b3c6-1aa7-4171-8f1e-68ea863f8e86/download/thailand-gcf-funded-activities.csv",
+      "sha256": "d4d9087fc4babe35eae3466af8c2a50417c06d007860cbdcff310c977e484cd5",
+      "rows": 4
+    },
+    {
+      "dataset": "timor-leste-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/aaa1d3c8-cea0-4e70-a2b7-624be1c7e358/resource/3f5255c3-bf74-4623-93ec-7928bfb82132/download/timor-leste-gcf-funded-activities.csv",
+      "sha256": "a06a3ee4305c75d3c7cbe7eabc61225ad20ac249ccf3e1a28b3fd377bb4273d4",
+      "rows": 4
+    },
+    {
+      "dataset": "togo-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/5847203f-5f8a-4f62-ab7a-317fc71233a2/resource/84c29d71-b769-4453-8b19-9d8c5688c415/download/togo-gcf-funded-activities.csv",
+      "sha256": "ba25b70e8f5c42cf571998ab376ac1f45e941b25d51a184d4a2c63dc1afa5b1e",
+      "rows": 12
+    },
+    {
+      "dataset": "tonga-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/1d6688b8-cc0b-4df4-97af-7d3380e2430d/resource/d627722a-b0dd-4129-bbb6-4a854f8cf6f3/download/tonga-gcf-funded-activities.csv",
+      "sha256": "a20eaa4dc1e4aa11efec3b4379c1c1428779659bfec9cfd963089f902daf83da",
+      "rows": 7
+    },
+    {
+      "dataset": "trinidad-and-tobago-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/117dd85e-8012-434d-bbb0-bedc1d5d7ca7/resource/6fd43956-a5e6-4126-b7ea-44f0ab72fc3d/download/trinidad-and-tobago-gcf-funded-activities.csv",
+      "sha256": "f89b65a77fbc3cfdd646b419b2b47589dc9392bac72b1cd7cd349417cd2addbd",
+      "rows": 4
+    },
+    {
+      "dataset": "tunisia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/f6736a8f-1694-4565-a536-34b1d25fb682/resource/f92004d4-b356-4706-8c86-1037a4777b62/download/tunisia-gcf-funded-activities.csv",
+      "sha256": "9ae1c8d1baed393ef8762aac7bcc51cb9dd6577f37fd5b430a4df9ac38790b66",
+      "rows": 10
+    },
+    {
+      "dataset": "turkmenistan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/c3b0ec01-273a-4bba-a935-96b11b0b6016/resource/1860434d-3986-4d3c-8f82-2f5218492921/download/turkmenistan-gcf-funded-activities.csv",
+      "sha256": "3aa0352f8e7bf0fbec107ceab171f3fdb1df99a0c1d25eb0bec36a0f0edbad4f",
+      "rows": 1
+    },
+    {
+      "dataset": "tuvalu-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/d11d3eea-ae91-4c48-ae41-ebbb21cb9b9c/resource/4059bec7-9f1c-44f6-ab8e-b6137fd5d6a8/download/tuvalu-gcf-funded-activities.csv",
+      "sha256": "69b3b5901e421f1e61d0e23503eb5337957d84321c49da210cbf6bd5d44d9908",
+      "rows": 3
+    },
+    {
+      "dataset": "uganda-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/fd9b7975-d4b7-418a-b3e1-e18ca5b05a31/resource/eb073df4-b4f7-43bd-90b9-0d284d7af98e/download/uganda-gcf-funded-activities.csv",
+      "sha256": "b1eb0fb1808730ab92c1265085b91d8c548b9871c2d00ad670e04cbb45e282a4",
+      "rows": 22
+    },
+    {
+      "dataset": "united-republic-of-tanzania-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/f50d56c6-2ecc-42a6-9bf1-9bfb290847c8/resource/c3244d32-0caf-4934-bbd7-d451e9df5266/download/united-republic-of-tanzania-gcf-funded-activities.csv",
+      "sha256": "2a80dba52e5ce99cc18256cec6a0c4ea03eb8a509082113166e502d2bd777bc4",
+      "rows": 12
+    },
+    {
+      "dataset": "uruguay-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/4c50ae1f-08be-4130-97d1-b4f5697e4b72/resource/53fe9c21-bd01-44f9-8ad6-c5fc8d773f89/download/uruguay-gcf-funded-activities.csv",
+      "sha256": "c8284ba5624a91be91bcd874d044922b10f0d642521b9eba9072e5636be882f6",
+      "rows": 5
+    },
+    {
+      "dataset": "uzbekistan-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/8faf5f44-7d99-421f-8cac-0f8652c504de/resource/80bd6e4c-7145-40ec-bf39-f6bc55ef831c/download/uzbekistan-gcf-funded-activities.csv",
+      "sha256": "e98d1cbac667c315662269cc44d2a78b654567c6c0aa791fafc7367befbff331",
+      "rows": 9
+    },
+    {
+      "dataset": "vanuatu-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/b6771f93-9a69-4e33-b598-7b96fcadb55e/resource/b1514485-eed4-4cc8-9f1d-d8b7a29433d0/download/vanuatu-gcf-funded-activities.csv",
+      "sha256": "b5ed3f7caaeeeabdb058674758ebcbfa5ccd7c43ca18ca3b2e2413faf8abb48f",
+      "rows": 7
+    },
+    {
+      "dataset": "viet-nam-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/30d229ed-44a7-412f-8fdc-b54e8fe45163/resource/eab876fe-6a27-4cda-b90e-217d2282e19e/download/viet-nam-gcf-funded-activities.csv",
+      "sha256": "4f9954b530a02d777972a90d3d75a3e6802a624f038ecd7773e3191e7913634d",
+      "rows": 8
+    },
+    {
+      "dataset": "zambia-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/e1cd0e39-c1a3-48d2-aacf-369f040fe356/resource/49739bd1-a89a-42c6-832d-8ee30ba169ba/download/zambia-gcf-funded-activities.csv",
+      "sha256": "cdd110555d23881fe87fd7d6923760393b4280880c12bb146dc08149395d43eb",
+      "rows": 12
+    },
+    {
+      "dataset": "zimbabwe-gcf-funded-activities",
+      "url": "https://data.humdata.org/dataset/5a826794-258a-4470-b77e-861f5ae23916/resource/da87023b-1ae0-4e14-b8d9-ec11d37be15e/download/zimbabwe-gcf-funded-activities.csv",
+      "sha256": "64fbd55f446f5d29b1db7b032ab1bef13c5fc0e76260ed9e2f1dc6e59b781be6",
+      "rows": 4
+    }
+  ]
+}

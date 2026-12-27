@@ -1,0 +1,94 @@
+Entity,Name,DAE,Type,Sector,# Approved,FA Financing,Approval Date,source_dataset
+Profonanpe,Peruvian Trust Fund for National Parks and Protected Areas,TRUE,National,Public,2,15212400,"November 5, 2015",gcf-accredited-entities
+UNDP,United Nations Development Programme,FALSE,International,Public,41,1364036688,"November 5, 2015",gcf-accredited-entities
+CSE,Centre de Suivi Ecologique,TRUE,National,Public,2,18109913.25,"November 5, 2015",gcf-accredited-entities
+KfW,Kreditanstalt für Wiederaufbau,FALSE,International,Public,3,193958539.92,"November 5, 2015",gcf-accredited-entities
+Acumen,"Acumen Fund, Inc.",FALSE,International,Private,7,260500000,"November 5, 2015",gcf-accredited-entities
+IDB,Inter-American Development Bank,FALSE,International,Public,12,1148852791,"November 5, 2015",gcf-accredited-entities
+ADB,Asian Development Bank,FALSE,International,Public,17,1696401020,"November 5, 2015",gcf-accredited-entities
+UNEP,United Nations Environment Programme,FALSE,International,Public,13,368271309.33,"June 30, 2016",gcf-accredited-entities
+WorldBank,International Bank for Reconstruction and Development and International Development Association,FALSE,International,Public,15,1733287592,"June 30, 2016",gcf-accredited-entities
+CAF,Corporación Andina de Fomento,TRUE,Regional,Public,6,412699075.95,"June 30, 2016",gcf-accredited-entities
+AFD,Agence Française de Developpement,FALSE,International,Public,8,816512502.84,"October 14, 2016",gcf-accredited-entities
+ADA_Morocco,Agency for Agricultural Development of Morocco,TRUE,National,Public,1,39292600,"October 14, 2016",gcf-accredited-entities
+EIF,Environmental Investment Fund,TRUE,National,Public,4,37704000,"October 14, 2016",gcf-accredited-entities
+EBRD,European Bank for Reconstruction and Development,FALSE,International,Public,9,1352569993.9,"October 14, 2016",gcf-accredited-entities
+CI,Conservation International Foundation,FALSE,International,Public,4,195814056,"October 14, 2016",gcf-accredited-entities
+DeutscheBank,Deutsche Bank AktienGesellschaft AG,FALSE,International,Private,2,130000000,"October 14, 2016",gcf-accredited-entities
+XacBank,XacBank JSC (Mongolia),TRUE,National,Private,4,65304153,"December 15, 2016",gcf-accredited-entities
+DBSA,Development Bank of Southern Africa,TRUE,Regional,Public,4,402832000,"December 15, 2016",gcf-accredited-entities
+SPREP,Secretariat of the Pacific Regional Environment Programme,TRUE,Regional,Public,1,18106905,"December 15, 2016",gcf-accredited-entities
+EIB,European Investment Bank,FALSE,International,Public,2,497039999.88,"April 6, 2017",gcf-accredited-entities
+NABARD,National Bank for Agriculture and Rural Development (India),TRUE,National,Public,3,154357000,"April 6, 2017",gcf-accredited-entities
+WFP,World Food Programme,FALSE,International,Public,10,158619320,"October 2, 2017",gcf-accredited-entities
+WWF,"World Wildlife Fund, Inc.",FALSE,International,Public,4,173051289,"October 2, 2017",gcf-accredited-entities
+MoFEC,Ministry of Finance of the Federal Democratic Republic of Ethiopia,TRUE,National,Public,2,89997436,"October 2, 2017",gcf-accredited-entities
+GIZ,Deutsche Gesellschaft fuer Internationale Zusammenarbeit (GIZ) GmbH,FALSE,International,Public,13,516299237.50000006,"March 1, 2018",gcf-accredited-entities
+CCCCC,Caribbean Community Climate Change Centre,TRUE,Regional,Public,4,116522592.28999999,"March 1, 2018",gcf-accredited-entities
+DOE_ATG,"Department of Environment, Ministry of Health and Environment, Government of Antigua and Barbuda",TRUE,National,Public,2,52706595,"March 1, 2018",gcf-accredited-entities
+FAO,Food and Agriculture Organization of the United Nations,FALSE,International,Public,31,1157545509,"March 1, 2018",gcf-accredited-entities
+MOE_Rwanda,Ministry of Environment (formerly Ministry of Natural Resources of Rwanda),TRUE,National,Public,3,99846649,"March 1, 2018",gcf-accredited-entities
+AfDB,African Development Bank,FALSE,International,Public,12,832045111.07,"March 1, 2018",gcf-accredited-entities
+IUCN,International Union for Conservation of Nature,FALSE,International,Public,6,164650488,"October 20, 2018",gcf-accredited-entities
+CABEI,Central American Bank for Economic Integration,TRUE,Regional,Public,4,453894029,"October 20, 2018",gcf-accredited-entities
+FMO,Nederlandse Financierings-Maatschappij voor Ontwikkelingslanden,FALSE,International,Public,4,571350000,"October 20, 2018",gcf-accredited-entities
+IFAD,International Fund for Agricultural Development,FALSE,International,Public,13,783709605.21,"February 28, 2019",gcf-accredited-entities
+BOAD,Banque Ouest Africaine de Développement (West African Development Bank),TRUE,Regional,Public,6,299879992.76,"February 28, 2019",gcf-accredited-entities
+AFC,Africa Finance Corporation,TRUE,Regional,Private,2,353755000,"February 28, 2019",gcf-accredited-entities
+MUFG_Bank,"MUFG Bank, Ltd",FALSE,International,Private,4,278000000,"July 8, 2019",gcf-accredited-entities
+IDCOL,Infrastructure Development Company Limited (Bangladesh),TRUE,National,Public,1,256480000,"November 13, 2020",gcf-accredited-entities
+PCA,Pegasus Capital Advisors,FALSE,International,Private,4,390500000,"November 13, 2020",gcf-accredited-entities
+JICA,Japan International Cooperation Agency,FALSE,International,Public,4,168494495,"July 1, 2021",gcf-accredited-entities
+SPC,Pacific Community,TRUE,Regional,Public,4,99866341,"October 7, 2021",gcf-accredited-entities
+AEPC,Alternative Energy Promotion Centre (Nepal),TRUE,National,Public,1,21128224,"October 7, 2021",gcf-accredited-entities
+NEMA,National Environment Management Authority of Kenya,TRUE,National,Public,1,9526603.26,"October 7, 2021",gcf-accredited-entities
+CRDB,CRDB Bank Plc,TRUE,National,Private,1,100000000,"October 7, 2021",gcf-accredited-entities
+SCA,Save the Children Australia,FALSE,International,Public,9,257095258,"May 19, 2022",gcf-accredited-entities
+MAAML,Macquarie Alternative Assets Management Limited,FALSE,International,Private,1,200000000,"May 19, 2022",gcf-accredited-entities
+KDB,Korea Development Bank,TRUE,National,Public,3,264430050,"October 20, 2022",gcf-accredited-entities
+PKSF,Palli Karma-Sahayak Foundation (Bangladesh),TRUE,National,Public,3,76840530,"July 13, 2023",gcf-accredited-entities
+CAMCO,Camco Management Limited,FALSE,International,Private,1,50000000,"October 25, 2023",gcf-accredited-entities
+IFC,International Finance Corporation,FALSE,International,Public,4,644000000,"October 25, 2023",gcf-accredited-entities
+COFIDES,Compañia Española de Financiación del Desarrollo,FALSE,International,Public,1,38054559.98,"March 6, 2024",gcf-accredited-entities
+Ecobank,Ecobank Ghana,TRUE,National,Private,1,16197530,"March 6, 2024",gcf-accredited-entities
+SIDBI,Small Industries Development Bank of India,TRUE,National,Public,3,265097890,"July 18, 2024",gcf-accredited-entities
+IDB_Invest,IDB Invest,FALSE,International,Public,1,118975948,"July 18, 2024",gcf-accredited-entities
+AGRA,Alliance for a Green Revolution in Africa,TRUE,Regional,Public,1,75623754,"February 20, 2025",gcf-accredited-entities
+LBA,La Banque Agricole (formerly Caisse Nationale de Credit Agricole du Senegal),TRUE,National,Private,1,27177684.99,"February 20, 2025",gcf-accredited-entities
+Mirova,Mirova Global Sustainable Equity Fund,FALSE,International,Private,1,87014999.96,"February 20, 2025",gcf-accredited-entities
+SANBI,South African National Biodiversity Institute,TRUE,National,Public,1,40104179,"July 3, 2025",gcf-accredited-entities
+CDB,Caribbean Development Bank,TRUE,Regional,Public,3,100905175,"July 3, 2025",gcf-accredited-entities
+MFEM_COK,"Ministry of Finance and Economic Management, Cook Islands",TRUE,National,Public,2,52494884,"October 30, 2025",gcf-accredited-entities
+GEF LatAm,GEF Brasil Investimentos Ltda,TRUE,National,Private,1,70000000,"October 30, 2025",gcf-accredited-entities
+Mandala,Mandala Capital,FALSE,International,Private,1,36000000,"October 30, 2025",gcf-accredited-entities
+Novastar,Novastar Ventures Limited,FALSE,International,Private,1,35000000,"October 30, 2025",gcf-accredited-entities
+KOICA,Korea International Cooperation Agency,TRUE,National,Public,1,25000000,"March 28, 2026",gcf-accredited-entities
+Enabel,Enabel (formerly Belgian Technical Cooperation - Cooperation Technique Belge),FALSE,International,Public,1,43409340.1,"March 28, 2026",gcf-accredited-entities
+KCB,KCB Bank Kenya Limited,TRUE,National,Private,1,43643200,"March 28, 2026",gcf-accredited-entities
+Clarmondial,Clarmondial AG,FALSE,International,Private,1,56000000,"March 28, 2026",gcf-accredited-entities
+Navis,Navis Capital Partners Pte. Ltd.,FALSE,International,Private,1,60000000,"March 28, 2026",gcf-accredited-entities
+CC GSH,CC Global Services Holdings Limited,FALSE,International,Private,1,37500000,"March 28, 2026",gcf-accredited-entities
+SIM,Sustainable Investment Management,FALSE,International,,1,85000000,"March 28, 2026",gcf-accredited-entities
+EcoEnterprises,EcoEnterprises Fund,FALSE,International,Private,1,34000000,"March 28, 2026",gcf-accredited-entities
+UNICEF,United Nations Children's Fund,FALSE,International,Public,1,69093470,"July 2, 2026",gcf-accredited-entities
+CGIAR,CGIAR System Organization,FALSE,International,Public,1,40000000,"July 2, 2026",gcf-accredited-entities
+Landbank,Land Bank of the Philippines,TRUE,National,Public,1,9999042.27,"November 14, 2019",gcf-accredited-entities
+NEFCO,Nordic Environment Finance Corporation,FALSE,International,Private,1,9900000,"March 12, 2020",gcf-accredited-entities
+FDB,Fiji Development Bank,TRUE,National,Public,1,2600000,"August 21, 2020",gcf-accredited-entities
+MCT,Micronesia Conservation Trust,TRUE,Regional,Public,2,17479625,"March 19, 2021",gcf-accredited-entities
+FMCN,Fondo Mexicano para la Conservación de la Naturaleza A.C.,TRUE,National,Public,2,34000000,"March 19, 2021",gcf-accredited-entities
+JSBank,JS Bank Limited (Pakistan),TRUE,National,Private,1,10000000,"May 19, 2022",gcf-accredited-entities
+OSS,Sahara and Sahel Observatory,TRUE,Regional,Public,2,19423832,"October 20, 2022",gcf-accredited-entities
+FundacionAvina,Fundación Avina,TRUE,Regional,Public,1,9388923,"October 25, 2023",gcf-accredited-entities
+FNEC,Fonds National pour L’Environnement,TRUE,National,Public,2,17987720,"October 25, 2023",gcf-accredited-entities
+BTFEC,Bhutan Trust Fund for Environmental Conservation,TRUE,National,Public,1,10000000,"July 18, 2024",gcf-accredited-entities
+LuxDev,"Agence luxembourgeoise pour la Coopération au Développement (Lux-Development S.A.) (known as ""Luxembourg Development Cooperation Agency"")",FALSE,International,Public,1,8650000,"July 18, 2024",gcf-accredited-entities
+OAF,One Acre Fund,FALSE,International,Public,1,25000000,"October 24, 2024",gcf-accredited-entities
+NRSP,National Rural Support Programme (Pakistan),TRUE,National,Public,1,25000000,"October 24, 2024",gcf-accredited-entities
+NCDD,National Committee for Sub-National Democratic Development,TRUE,National,Public,1,9783456,"October 30, 2025",gcf-accredited-entities
+EPIU,"Environmental Projects Implementation Unit, State Agency of the Ministry of Environment, Armenia",TRUE,National,Public,2,18993832,"October 30, 2025",gcf-accredited-entities
+IICA,Instituto Interamericano de Cooperación para la Agricultura,TRUE,Regional,Public,2,46511792,"October 30, 2025",gcf-accredited-entities
+ACTED,ACTED,FALSE,International,Public,2,50000000,"March 28, 2026",gcf-accredited-entities
+MoFNP_ZMB,Ministry of Finance and National Planning,TRUE,National,,1,25000000,"March 28, 2026",gcf-accredited-entities
+Kemitraan,Kemitraan bagi Pembaruan Tata Pemerintahan (Partnership for Governance Reform) (Indonesia),TRUE,National,Public,1,9310960,"July 2, 2026",gcf-accredited-entities
+NTNC,National Trust for Nature Conservation (Nepal),TRUE,National,Public,1,8509500,"July 2, 2026",gcf-accredited-entities

@@ -78,6 +78,40 @@ Effect is the rank-biserial correlation (Mann-Whitney, positive means the first 
 | Do single-country projects differ in size between LDC and other countries? | Mann-Whitney U | -0.117 | 0.11 | 0.32 |
 | Do single-country projects differ in size between SIDS and other countries? | Mann-Whitney U | -0.136 | 0.14 | 0.32 |
 
+Median size, direct access minus international: USD -11.2m (95% bootstrap interval -15.0m to -4.0m).
+
+## Is direct access growing?
+
+| approval_year | projects | direct | direct_share |
+| --- | --- | --- | --- |
+| 2015 | 8 | 2 | 25.0% |
+| 2016 | 27 | 7 | 25.9% |
+| 2017 | 19 | 4 | 21.1% |
+| 2018 | 42 | 8 | 19.0% |
+| 2019 | 32 | 7 | 21.9% |
+| 2020 | 37 | 7 | 18.9% |
+| 2021 | 32 | 9 | 28.1% |
+| 2022 | 19 | 9 | 47.4% |
+| 2023 | 34 | 8 | 23.5% |
+| 2024 | 44 | 14 | 31.8% |
+| 2025 | 50 | 17 | 34.0% |
+| 2026 | 28 | 9 | 32.1% |
+
+Kendall's tau between approval year and direct access: 0.085 (p = 0.055).
+
+![Direct access trend](figures/direct_access_trend.png)
+
+## Readiness programme
+
+### By region
+
+| region | grants | financing_usd | median_usd | cancellation_rate |
+| --- | --- | --- | --- | --- |
+| Africa | 275 | 250,837,385 | 443,130 | 2.2% |
+| Latin America and the Caribbean | 280 | 223,173,358 | 550,000 | 2.9% |
+| Asia and the Pacific | 208 | 162,424,100 | 480,322 | 4.3% |
+| Eastern Europe, Central Asia, and the Middle East | 112 | 104,073,359 | 676,648 | 1.8% |
+
 ## What is associated with project size
 
 OLS on log GCF funding, HC3 standard errors, n = 372, R² = 0.350. These are associations, not causal effects.
@@ -91,6 +125,16 @@ OLS on log GCF funding, HC3 standard errors, n = 372, R² = 0.350. These are ass
 | private | -0.093 | -0.338 | 0.152 | 0.46 | -8.9% |
 | log_countries | 0.462 | 0.343 | 0.580 | 2.4e-14 | +58.7% |
 | years_since_2015 | 0.038 | 0.015 | 0.061 | 0.0012 | +3.9% |
+
+### Diagnostics
+
+| diagnostic | value |
+| --- | --- |
+| Breusch-Pagan p-value (constant variance) | 7.19e-05 |
+| Jarque-Bera p-value (normal residuals) | 0.0657 |
+| Largest variance inflation factor | 1.43 |
+
+Small p-values indicate a violated assumption. HC3 errors allow for non-constant variance.
 
 ## Classifying Readiness grants
 
@@ -114,6 +158,27 @@ Per class, for the logistic regression:
 Suggestions were produced for 325 unlabelled grants; 146 fall below 60% confidence and are flagged for human review. The accuracy above was measured on labelled grants; it may be lower on unlabelled ones if they differ systematically.
 
 ![Classifier comparison](figures/classifier_comparison.png)
+
+### How far can suggestions be trusted?
+
+Cross-validated accuracy when only suggestions above a confidence level are accepted.
+
+| min_confidence | coverage | accuracy |
+| --- | --- | --- |
+| 0% | 100.0% | 79.6% |
+| 50% | 86.9% | 85.1% |
+| 60% | 74.7% | 88.6% |
+| 70% | 63.1% | 93.4% |
+| 80% | 51.5% | 97.5% |
+
+### What the model relies on
+
+| activity | top_words |
+| --- | --- |
+| Adaptation Planning (AP) | adaptation, planning, process, national, nap, plan, processes, change |
+| NDA Strengthening, including country programming (SP, NDA, CP) | country, nda, engagement, institutional, readiness, gcf, climate, fund |
+| Strategic Framework (SF) | technology, ndc, energy, redd, framework, green, cities, honduras |
+| Support for direct access entities (ES) | accreditation, accessing, entity, direct, support, projects, gap, track |
 
 ## Document retrieval
 

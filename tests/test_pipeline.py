@@ -33,6 +33,7 @@ def test_run_writes_every_output(tmp_path):
     assert cli.run(RAW, tmp_path / "processed", tmp_path / "reports") == 0
     for relative in (
         "reports/findings.md",
+        "reports/dashboard.html",
         "reports/figures/funding_by_region.png",
         "processed/powerbi/projects.csv",
         "processed/readiness_activity_suggestions.csv",

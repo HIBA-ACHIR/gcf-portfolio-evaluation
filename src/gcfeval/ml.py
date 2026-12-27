@@ -104,3 +104,45 @@ def impute_activities(readiness: pd.DataFrame) -> pd.DataFrame:
     out["confidence"] = probabilities.max(axis=1).round(3)
     out["needs_review"] = out["confidence"] < REVIEW_THRESHOLD
     return out.reset_index(drop=True)
+
+
+def threshold_table(
+    readiness: pd.DataFrame, thresholds=(0.0, 0.5, 0.6, 0.7, 0.8), folds: int = 5
+) -> pd.DataFrame:
+    """Out-of-fold accuracy and coverage when only confident suggestions are accepted."""
+    labelled = readiness.dropna(subset=["activity", "title"])
+    x, y = labelled["title"], labelled["activity"].to_numpy()
+    splitter = StratifiedGroupKFold(n_splits=folds, shuffle=True, random_state=SEED)
+    probabilities = cross_val_predict(
+        make_model(), x, y, cv=splitter, groups=title_groups(x), method="predict_proba"
+    )
+    predicted = np.unique(y)[probabilities.argmax(axis=1)]
+    confidence = probabilities.max(axis=1)
+    rows = []
+    for threshold in thresholds:
+        accepted = confidence >= threshold
+        rows.append(
+            {
+                "min_confidence": threshold,
+                "coverage": accepted.mean(),
+                "accuracy": (predicted[accepted] == y[accepted]).mean(),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+def top_terms(readiness: pd.DataFrame, k: int = 8) -> pd.DataFrame:
+    """Words with the largest weight for each class, to check what the model relies on."""
+    labelled = readiness.dropna(subset=["activity", "title"])
+    # min_df drops one-off tokens, such as whole titles whose words were run together.
+    vectorizer = TfidfVectorizer(sublinear_tf=True, stop_words="english", min_df=3)
+    features = vectorizer.fit_transform(labelled["title"])
+    model = LogisticRegression(max_iter=5000, C=5.0, random_state=SEED)
+    model.fit(features, labelled["activity"])
+    words = vectorizer.get_feature_names_out()
+    return pd.DataFrame(
+        {
+            "activity": model.classes_,
+            "top_words": [", ".join(words[np.argsort(row)[::-1][:k]]) for row in model.coef_],
+        }
+    )

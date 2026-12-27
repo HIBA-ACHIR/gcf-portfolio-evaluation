@@ -7,7 +7,7 @@ retrieval, a findings report and a Power BI model.
 > Independent personal project using public data. It is not affiliated with or endorsed
 > by the Green Climate Fund or its Independent Evaluation Unit.
 
-[![CI](https://github.com/HIBA-ACHIR/realbank/actions/workflows/ci.yml/badge.svg)](https://github.com/HIBA-ACHIR/realbank/actions/workflows/ci.yml)
+[![CI](https://github.com/HIBA-ACHIR/gcf-portfolio-evaluation/actions/workflows/ci.yml/badge.svg)](https://github.com/HIBA-ACHIR/gcf-portfolio-evaluation/actions/workflows/ci.yml)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Licence: MIT](https://img.shields.io/badge/code-MIT-green)
 ![Data: CC BY](https://img.shields.io/badge/data-CC%20BY-lightgrey)

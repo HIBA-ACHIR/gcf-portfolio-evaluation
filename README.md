@@ -35,7 +35,18 @@ Snapshot retrieved on 27 December 2026 (372 funded activities, USD 21.38 billion
   adjusts for theme, sector, number of countries and year, puts the gap at about 23%.
 - 325 Readiness grants have no activity label. A TF-IDF classifier reaches 0.80 macro-F1
   in grouped cross-validation (keyword rules: 0.71) and flags uncertain suggestions.
+- Accepting only suggestions with at least 70% confidence gives 93% accuracy and covers
+  63% of grants, so the rest can go to human review.
+- The direct access share of approvals rose in recent years, but the trend over the whole
+  period is not significant at the 5% level (Kendall's tau 0.09, p = 0.055).
 - Title search reaches a mean precision@10 of 0.85 (random ranking: 0.34).
+
+## Interactive dashboard
+
+[reports/dashboard.html](reports/dashboard.html) filters the portfolio by region, theme and
+access modality. Download it and open it in a browser; it needs no server.
+
+![Dashboard](docs/images/dashboard.png)
 
 ## Portfolio at a glance
 
@@ -48,6 +59,10 @@ Snapshot retrieved on 27 December 2026 (372 funded activities, USD 21.38 billion
 ## Machine learning
 
 ![Classifier comparison](reports/figures/classifier_comparison.png)
+
+## Direct access over time
+
+![Direct access trend](reports/figures/direct_access_trend.png)
 
 ## Screenshots
 
@@ -88,6 +103,7 @@ ruff check .
 | `src/gcfeval/ml.py` | Readiness activity classifier with baselines |
 | `src/gcfeval/search.py` | Retrieval and its evaluation |
 | `src/gcfeval/extract.py` | Country extraction from titles and its evaluation |
+| `src/gcfeval/dashboard.py` | Self-contained interactive dashboard |
 | `powerbi/` | Model relationships and DAX measures |
 | `docs/` | [Data dictionary](docs/data_dictionary.md), [methodology and limitations](docs/methodology.md) |
 | `data/raw/` | Committed data snapshot and manifest |

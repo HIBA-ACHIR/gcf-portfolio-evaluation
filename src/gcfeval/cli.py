@@ -8,7 +8,7 @@ import logging
 import sys
 from pathlib import Path
 
-from gcfeval import clean, extract, ingest, ml, report, search, validate
+from gcfeval import clean, dashboard, extract, ingest, ml, report, search, validate
 
 RAW = Path("data/raw")
 PROCESSED = Path("data/processed")
@@ -42,6 +42,7 @@ def run(raw_dir: Path = RAW, processed_dir: Path = PROCESSED, reports_dir: Path 
     manifest = json.loads((raw_dir / "manifest.json").read_text(encoding="utf-8"))
     report.write_figures(tables, reports_dir / "figures")
     report.write_report(tables, checks, manifest["retrieved_at"][:10], reports_dir / "findings.md")
+    dashboard.write_dashboard(tables, manifest["retrieved_at"][:10], reports_dir / "dashboard.html")
     logging.info("Wrote %s, %s", reports_dir / "findings.md", processed_dir)
     return 0
 

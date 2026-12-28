@@ -1,0 +1,172 @@
+{
+  "config": "{\"version\": \"5.43\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU10\", \"version\": \"5.61\", \"type\": 2}}, \"activeSectionIndex\": 0}",
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "SharedResources",
+        "type": 2,
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ]
+      }
+    }
+  ],
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "name": "overview",
+      "displayName": "Portfolio overview",
+      "displayOption": 1,
+      "ordinal": 0,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 20,
+          "z": 0,
+          "width": 400,
+          "height": 80,
+          "config": "{\"name\": \"overview00\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 20, \"z\": 0, \"width\": 400, \"height\": 80, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"countries.region\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"countries\", \"Entity\": \"countries\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"countries\"}}, \"Property\": \"region\"}, \"Name\": \"countries.region\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Region'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 440,
+          "y": 20,
+          "z": 1,
+          "width": 400,
+          "height": 80,
+          "config": "{\"name\": \"overview01\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 440, \"y\": 20, \"z\": 1, \"width\": 400, \"height\": 80, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"projects.theme\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"theme\"}, \"Name\": \"projects.theme\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Theme'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 860,
+          "y": 20,
+          "z": 2,
+          "width": 400,
+          "height": 80,
+          "config": "{\"name\": \"overview02\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 860, \"y\": 20, \"z\": 2, \"width\": 400, \"height\": 80, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"projects.direct_access\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"direct_access\"}, \"Name\": \"projects.direct_access\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Direct access'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 120,
+          "z": 3,
+          "width": 295,
+          "height": 120,
+          "config": "{\"name\": \"overview03\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 120, \"z\": 3, \"width\": 295, \"height\": 120, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"projects.Allocated Funding\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"Allocated Funding\"}, \"Name\": \"projects.Allocated Funding\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'GCF funding (USD)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 335,
+          "y": 120,
+          "z": 4,
+          "width": 295,
+          "height": 120,
+          "config": "{\"name\": \"overview04\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 335, \"y\": 120, \"z\": 4, \"width\": 295, \"height\": 120, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"projects.Projects\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"Projects\"}, \"Name\": \"projects.Projects\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Projects'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 120,
+          "z": 5,
+          "width": 295,
+          "height": 120,
+          "config": "{\"name\": \"overview05\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 120, \"z\": 5, \"width\": 295, \"height\": 120, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"projects.Median Project Size\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"Median Project Size\"}, \"Name\": \"projects.Median Project Size\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Median project size (USD)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 965,
+          "y": 120,
+          "z": 6,
+          "width": 295,
+          "height": 120,
+          "config": "{\"name\": \"overview06\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 965, \"y\": 120, \"z\": 6, \"width\": 295, \"height\": 120, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"projects.Direct Access Share\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"Direct Access Share\"}, \"Name\": \"projects.Direct Access Share\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Direct access share'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 260,
+          "z": 7,
+          "width": 610,
+          "height": 210,
+          "config": "{\"name\": \"overview07\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 260, \"z\": 7, \"width\": 610, \"height\": 210, \"tabOrder\": 7}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"countries.region\", \"active\": true}], \"Y\": [{\"queryRef\": \"projects.Allocated Funding\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"countries\", \"Entity\": \"countries\", \"Type\": 0}, {\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"countries\"}}, \"Property\": \"region\"}, \"Name\": \"countries.region\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"Allocated Funding\"}, \"Name\": \"projects.Allocated Funding\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Funding by region'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 260,
+          "z": 8,
+          "width": 610,
+          "height": 210,
+          "config": "{\"name\": \"overview08\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 260, \"z\": 8, \"width\": 610, \"height\": 210, \"tabOrder\": 8}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"projects.theme\", \"active\": true}], \"Y\": [{\"queryRef\": \"projects.Allocated Funding\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}, {\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"theme\"}, \"Name\": \"projects.theme\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"Allocated Funding\"}, \"Name\": \"projects.Allocated Funding\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Funding by theme'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 490,
+          "z": 9,
+          "width": 1240,
+          "height": 210,
+          "config": "{\"name\": \"overview09\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 490, \"z\": 9, \"width\": 1240, \"height\": 210, \"tabOrder\": 9}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"projects.approval_year\", \"active\": true}], \"Y\": [{\"queryRef\": \"projects.Projects\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}, {\"Name\": \"projects\", \"Entity\": \"projects\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"approval_year\"}, \"Name\": \"projects.approval_year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"projects\"}}, \"Property\": \"Projects\"}, \"Name\": \"projects.Projects\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Approvals by year'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "readiness",
+      "displayName": "Readiness programme",
+      "displayOption": 1,
+      "ordinal": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 20,
+          "z": 0,
+          "width": 610,
+          "height": 130,
+          "config": "{\"name\": \"readiness00\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 20, \"z\": 0, \"width\": 610, \"height\": 130, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"readiness.Readiness Funding\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"readiness\", \"Entity\": \"readiness\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"readiness\"}}, \"Property\": \"Readiness Funding\"}, \"Name\": \"readiness.Readiness Funding\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Readiness funding (USD)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 20,
+          "z": 1,
+          "width": 610,
+          "height": 130,
+          "config": "{\"name\": \"readiness01\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 20, \"z\": 1, \"width\": 610, \"height\": 130, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"readiness.Readiness Cancellation Rate\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"readiness\", \"Entity\": \"readiness\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"readiness\"}}, \"Property\": \"Readiness Cancellation Rate\"}, \"Name\": \"readiness.Readiness Cancellation Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cancellation rate'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 170,
+          "z": 2,
+          "width": 610,
+          "height": 530,
+          "config": "{\"name\": \"readiness02\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 170, \"z\": 2, \"width\": 610, \"height\": 530, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"readiness.region\", \"active\": true}], \"Y\": [{\"queryRef\": \"readiness.Readiness Funding\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"readiness\", \"Entity\": \"readiness\", \"Type\": 0}, {\"Name\": \"readiness\", \"Entity\": \"readiness\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"readiness\"}}, \"Property\": \"region\"}, \"Name\": \"readiness.region\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"readiness\"}}, \"Property\": \"Readiness Funding\"}, \"Name\": \"readiness.Readiness Funding\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Funding by region'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 170,
+          "z": 3,
+          "width": 610,
+          "height": 530,
+          "config": "{\"name\": \"readiness03\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 170, \"z\": 3, \"width\": 610, \"height\": 530, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"readiness.activity\", \"active\": true}], \"Y\": [{\"queryRef\": \"readiness.Readiness Funding\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"readiness\", \"Entity\": \"readiness\", \"Type\": 0}, {\"Name\": \"readiness\", \"Entity\": \"readiness\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"readiness\"}}, \"Property\": \"activity\"}, \"Name\": \"readiness.activity\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"readiness\"}}, \"Property\": \"Readiness Funding\"}, \"Name\": \"readiness.Readiness Funding\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Funding by activity'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ]
+}

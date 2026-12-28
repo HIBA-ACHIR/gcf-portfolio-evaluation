@@ -122,8 +122,13 @@ def field(kind: str, table: str, name: str) -> dict:
     }
 
 
-def measure(name: str, table: str = "projects") -> dict:
-    return field("Measure", table, name)
+def measure_table(name: str) -> str:
+    """The table a measure belongs to; visuals must reference it there."""
+    return "readiness" if name.startswith("Readiness") else "projects"
+
+
+def measure(name: str) -> dict:
+    return field("Measure", measure_table(name), name)
 
 
 def column(table: str, name: str) -> dict:
@@ -209,38 +214,82 @@ PAGES = {
 }
 
 
-def visual_json(name: str, spec: tuple, order: int) -> dict:
+def visual_container(name: str, spec: tuple, order: int) -> dict:
+    """One visual in the classic report.json layout, whose settings are JSON strings."""
     kind, title, (x, y, width, height), roles = spec
-    query = {
-        role: {"projections": [measure(value) if isinstance(value, str) else value]}
-        for role, value in roles.items()
-    }
+    fields = {r: measure(v) if isinstance(v, str) else v for r, v in roles.items()}
+    sources, selects = [], []
+    for item in fields.values():
+        ((field_kind, body),) = item["field"].items()
+        table = body["Expression"]["SourceRef"]["Entity"]
+        sources.append({"Name": table, "Entity": table, "Type": 0})
+        selects.append(
+            {
+                field_kind: {
+                    "Expression": {"SourceRef": {"Source": table}},
+                    "Property": body["Property"],
+                },
+                "Name": item["queryRef"],
+            }
+        )
     text = {"expr": {"Literal": {"Value": f"'{title}'"}}}
     show = {"expr": {"Literal": {"Value": "true"}}}
-    return {
-        "$schema": f"{SCHEMAS}/item/report/definition/visualContainer/1.0.0/schema.json",
+    position = {"x": x, "y": y, "z": order, "width": width, "height": height}
+    config = {
         "name": name,
-        "position": {
-            "x": x,
-            "y": y,
-            "z": order,
-            "width": width,
-            "height": height,
-            "tabOrder": order,
-        },
-        "visual": {
+        "layouts": [{"id": 0, "position": {**position, "tabOrder": order}}],
+        "singleVisual": {
             "visualType": kind,
-            "query": {"queryState": query},
-            "visualContainerObjects": {"title": [{"properties": {"show": show, "text": text}}]},
+            "projections": {
+                role: [{"queryRef": item["queryRef"], "active": True}]
+                for role, item in fields.items()
+            },
+            "prototypeQuery": {"Version": 2, "From": sources, "Select": selects},
             "drillFilterOtherVisuals": True,
+            "vcObjects": {"title": [{"properties": {"show": show, "text": text}}]},
         },
+    }
+    if kind == "slicer":
+        # A list slicer this short shows a single value, so use a dropdown.
+        mode = {"expr": {"Literal": {"Value": "'Dropdown'"}}}
+        config["singleVisual"]["objects"] = {"data": [{"properties": {"mode": mode}}]}
+    return {**position, "config": json.dumps(config), "filters": "[]"}
+
+
+def report_layout() -> dict:
+    sections = [
+        {
+            "name": page,
+            "displayName": title,
+            "displayOption": 1,
+            "ordinal": ordinal,
+            "width": 1280,
+            "height": 720,
+            "config": "{}",
+            "filters": "[]",
+            "visualContainers": [
+                visual_container(f"{page}{order:02d}", spec, order)
+                for order, spec in enumerate(visuals)
+            ],
+        }
+        for ordinal, (page, (title, visuals)) in enumerate(PAGES.items())
+    ]
+    # Power BI fails with "report failed to load" when no base theme is declared.
+    theme = {"name": "CY24SU10", "version": "5.61", "type": 2}
+    theme_file = {"name": theme["name"], "path": f"BaseThemes/{theme['name']}.json", "type": 202}
+    package = {"name": "SharedResources", "type": 2, "disabled": False, "items": [theme_file]}
+    config = {"version": "5.43", "themeCollection": {"baseTheme": theme}, "activeSectionIndex": 0}
+    return {
+        "config": json.dumps(config),
+        "resourcePackages": [{"resourcePackage": package}],
+        "layoutOptimization": 0,
+        "sections": sections,
     }
 
 
 def project_files(tables: dict[str, pd.DataFrame], measures: list[tuple[str, str]]) -> dict:
     """Every file of the project, keyed by path relative to the .pbip folder."""
     report, model = f"{NAME}.Report", f"{NAME}.SemanticModel"
-    definition = f"{SCHEMAS}/item/report/definition"
     files: dict[str, object] = {
         f"{NAME}.pbip": {
             "$schema": f"{SCHEMAS}/pbip/pbipProperties/1.0.0/schema.json",
@@ -253,20 +302,7 @@ def project_files(tables: dict[str, pd.DataFrame], measures: list[tuple[str, str
             "version": "4.0",
             "datasetReference": {"byPath": {"path": f"../{model}"}},
         },
-        f"{report}/definition/version.json": {
-            "$schema": f"{definition}/versionMetadata/1.0.0/schema.json",
-            "version": "1.0.0",
-        },
-        f"{report}/definition/report.json": {
-            "$schema": f"{definition}/report/1.0.0/schema.json",
-            "themeCollection": {},
-            "layoutOptimization": "None",
-        },
-        f"{report}/definition/pages/pages.json": {
-            "$schema": f"{definition}/pagesMetadata/1.0.0/schema.json",
-            "pageOrder": list(PAGES),
-            "activePageName": next(iter(PAGES)),
-        },
+        f"{report}/report.json": report_layout(),
         f"{model}/definition.pbism": {"version": "4.0", "settings": {}},
         f"{model}/definition/database.tmdl": "database\n\tcompatibilityLevel: 1567\n",
         f"{model}/definition/model.tmdl": "model Model\n\tculture: en-US\n"
@@ -274,22 +310,9 @@ def project_files(tables: dict[str, pd.DataFrame], measures: list[tuple[str, str
         + "".join(f"ref table {name}\n" for name in tables),
         f"{model}/definition/relationships.tmdl": relationships_tmdl(),
     }
-    for page, (title, visuals) in PAGES.items():
-        folder = f"{report}/definition/pages/{page}"
-        files[f"{folder}/page.json"] = {
-            "$schema": f"{definition}/page/1.0.0/schema.json",
-            "name": page,
-            "displayName": title,
-            "displayOption": "FitToPage",
-            "height": 720,
-            "width": 1280,
-        }
-        for order, spec in enumerate(visuals):
-            name = f"{page}{order:02d}"
-            files[f"{folder}/visuals/{name}/visual.json"] = visual_json(name, spec, order)
 
     for name, frame in tables.items():
-        owned = [m for m in measures if m[0].startswith("Readiness") == (name == "readiness")]
+        owned = [m for m in measures if measure_table(m[0]) == name]
         if name not in ("projects", "readiness"):
             owned = []
         files[f"{model}/definition/tables/{name}.tmdl"] = table_tmdl(name, frame, owned)
@@ -298,6 +321,10 @@ def project_files(tables: dict[str, pd.DataFrame], measures: list[tuple[str, str
 
 def write_project(tables: dict[str, pd.DataFrame], folder: Path) -> list[Path]:
     measures = read_measures(folder / "measures.dax")
+    # The source leaves many activities empty, which charts would show as an unnamed bar.
+    readiness = tables["readiness"]
+    activity = readiness["activity"].fillna("Not specified")
+    tables = {**tables, "readiness": readiness.assign(activity=activity)}
     # Regenerate from scratch so removed pages or tables do not linger.
     for item in (f"{NAME}.Report/definition", f"{NAME}.SemanticModel/definition"):
         shutil.rmtree(folder / item, ignore_errors=True)

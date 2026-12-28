@@ -50,12 +50,11 @@ access modality. Download it and open it in a browser; it needs no server.
 
 ## Power BI
 
-A ready-made [Power BI project](powerbi/README.md) with the data model, measures and two
-report pages.
+A [Power BI project](powerbi/README.md) with the data model, DAX measures and two report pages.
 
-![Power BI layout preview](docs/images/powerbi_preview.png)
+![Power BI portfolio overview](docs/images/powerbi_overview.png)
 
-_Layout preview drawn in Python from the project data, not a Power BI screenshot._
+![Power BI Readiness programme](docs/images/powerbi_readiness.png)
 
 ## Portfolio at a glance
 

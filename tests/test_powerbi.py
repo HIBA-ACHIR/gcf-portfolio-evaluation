@@ -1,4 +1,5 @@
 import base64
+import json
 import re
 import shutil
 import zlib
@@ -33,6 +34,16 @@ def test_report_only_uses_fields_that_exist(tmp_path):
             for value in roles.values():
                 if isinstance(value, str):
                     assert value in measures
+                    table = powerbi.measure(value)["queryRef"].split(".")[0]
+                    model = tmp_path / "GCFPortfolio.SemanticModel" / "definition" / "tables"
+                    assert f"measure '{value}'" in (model / f"{table}.tmdl").read_text("utf-8")
                 else:
                     table, name = value["queryRef"].split(".")
                     assert name in tables[table].columns
+
+
+def test_report_declares_a_base_theme():
+    """Without one, Power BI Desktop shows "report failed to load"."""
+    layout = powerbi.report_layout()
+    theme = json.loads(layout["config"])["themeCollection"]["baseTheme"]["name"]
+    assert theme in layout["resourcePackages"][0]["resourcePackage"]["items"][0]["path"]

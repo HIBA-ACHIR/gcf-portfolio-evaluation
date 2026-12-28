@@ -8,26 +8,24 @@ and two report pages (portfolio overview and Readiness programme).
 1. Install [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop)
    (free, Windows).
 2. Double-click `GCFPortfolio.pbip`. If Power BI asks for it, enable
-   **Power BI Project (.pbip)** and **enhanced report format (PBIR)** under
-   *File > Options > Preview features*, then reopen.
-3. Click **Refresh**. The data is embedded in the project, so there are no paths to set.
+   **Power BI Project (.pbip)** under *File > Options > Preview features*, then reopen.
+3. Click **Refresh** on the *Home* tab. The data is embedded in the project, so there are no
+   paths to set. Visuals stay empty until the refresh finishes.
 
-![Layout preview](../docs/images/powerbi_preview.png)
+## Pages
 
-The image above is a layout preview drawn in Python, not a Power BI screenshot.
+![Portfolio overview](../docs/images/powerbi_overview.png)
 
-## Status
+![Readiness programme](../docs/images/powerbi_readiness.png)
 
-The JSON files are validated against Microsoft's published schemas. The project has not yet
-been opened in Power BI Desktop.
+Screenshots from Power BI Desktop 2.161 (French locale: *Md* is billion, *Tout* is All).
+Many Readiness activities are empty in the source and appear as *Not specified*.
 
 ## Regenerate
 
 ```bash
-gcfeval powerbi                        # rebuild the project from data/raw
-python docs/make_powerbi_preview.py    # redraw the preview
+gcfeval powerbi    # rebuild the project from data/raw
 ```
 
-`gcfeval powerbi` overwrites the model and report definitions, so save manual changes in
-Power BI Desktop under another name first. Measures are defined in
-[measures.dax](measures.dax).
+This overwrites the model and report definitions, so save manual changes in Power BI Desktop
+under another name first. Measures are defined in [measures.dax](measures.dax).
